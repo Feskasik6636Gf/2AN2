@@ -19,7 +19,7 @@ S(56,'kitchen',cl('h',1.7,2.0),[h(0,{gestures:[[0,'stick']],moods:[[0,'love']]})
 S(57,'kitchen',{move:'push',zoom:[2.3,2.8],follow:'h',bgBlur:4},[h(0,{gestures:[[0,'stick']],moods:[[0,'joy']]})],{tags:[[.4,3.4,'ONE LOAF = ONE NOTCH',{actor:'h',dx:-240,dy:-60}]]}),
 S(58,'garage','panR',[h([-1.5,4.7],{gestures:[[0,'stick']],moods:[[0,'joy']],moves:[{t0:.2,t1:1.6,to:[-.1,4.7]}]}),A('t',C.TOM,[1.2,4.9],{gestures:[[0,'crossed']],moods:[[0,'worry']]})],{neon:true}),
 S(59,'garage',md('t',1.25,1.45),[h([-.7,4.7],{gestures:[[0,'stick']],moods:[[0,'joy']]}),A('t',C.TOM,[.9,4.8],{gestures:[[0,'stick']],moods:[[0,'worry']]})],{says:[['what','this',"What's this?",'t'],['its','you',"It's what I owe you.",'h']]}),
-S(60,'garage',cl('t',1.7,2.0),[A('t',C.TOM,0,{gestures:[[0,'stick']],moods:[[0,'smug']]})],{says:[['bring','bread','Bring it back when you need bread.','h']],fgHeads:[[-2.9,2.2]],fgBlur:12}),
+S(60,'garage',md('t',1.25,1.45),[h([-.7,4.7],{gestures:[[0,'stick']],moods:[[0,'joy']]}),A('t',C.TOM,[.9,4.8],{gestures:[[0,'stick']],moods:[[0,'smug']]})],{says:[['bring','bread','Bring it back when you need bread.','h']]}),
 S(61,'garage',co('t',2.3,1.8),[A('t',C.TOM,0,{gestures:[[0,'stick']],moods:[[0,'wow']],reacts:[[2,'lean']]})]),
 S(62,'garage',cl('t',1.8,2.1),[A('t',C.TOM,0,{gestures:[[0,'stick'],[1.2,'thumbsUp']],moods:[[0,'worry'],[.8,'joy']],reacts:[[.9,'nod']]})],{says:[['fine','fine','Fine.','t']]}),
 S(63,'garage','push',[h([-.7,4.7],{moods:[[0,'wow']],reacts:[[.5,'jump']]}),A('t',C.TOM,[.9,4.8],{gestures:[[0,'shoe']],moods:[[0,'joy']]})],{says:[['ill','shoes',"I'll make your shoes.",'t']]}),

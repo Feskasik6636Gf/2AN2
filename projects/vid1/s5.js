@@ -6,7 +6,7 @@ module.exports=[
 // ---------- незнакомец с монетой ----------
 S(176,'cafeInside','push',[A('s',C.STR,[-2.6,4.6],{moods:[[0,'tired']],moves:[{t0:.2,t1:3.2,to:[.9,4.6]}]}),h([-.7,4.6],{moods:[[0,'wow']],gestures:[[0,'loaf']]})],{fx:[[.3,'dustRun',{target:'s'}]],tags:[[2.2,4.3,'THE STRANGER',{actor:'s',dx:140,dy:-220}]]}),
 S(177,'road',{move:'track',follow:'s',zoom:[1.1,1.25]},[A('s',C.STR,[-3,5.8],{moods:[[0,'tired']],moves:[{t0:.1,t1:2.8,to:[1.4,5.8]}]})],{tags:[[.4,2.8,'FAR FROM HOME',{actor:'s',dx:130,dy:-220}]]}),
-S(178,'cafeInside',{move:'push',zoom:[2.0,2.4],follow:'s',bgBlur:3},[A('s',C.STR,[.6,4.6],{gestures:[[0,'coin']],moods:[[0,'calm']]}),h([-.9,4.6],{moods:[[0,'wow']]})],{tags:[[.4,2.2,'A SMALL ROUND PIECE OF METAL',{actor:'s',dx:-420,dy:-120}]]}),
+S(178,'cafeInside',{move:'push',zoom:[2.0,2.4],follow:'s',bgBlur:3},[A('s',C.STR,[.6,4.6],{gestures:[[0,'coin']],moods:[[0,'calm']]}),h([-.9,4.6],{moods:[[0,'wow']]})],{tags:[[.4,2.2,'A ROUND PIECE OF METAL',{actor:'s',dx:-190,dy:-250}]]}),
 S(179,'cafeInside',cl('h',1.7,2.0),[h(0,{gestures:[[0,'coin']],moods:[[0,'wow']]})],{fx:[[.4,'sparkles',{target:'h'}]]}),
 I(180,{type:'counter',from:0,to:1,label:'COIN — A FACE STAMPED ON ONE SIDE',icon:'money',dur:1.0},{cam:'punch'}),
 S(181,'cafeInside','push',[A('s',C.STR,[.9,4.6],{gestures:[[0,'coin']],moods:[[0,'smug']]}),h([-.8,4.6],{moods:[[0,'worry']]})],{says:[['im','baker',"I'm told you're the baker.",'s']],neon:true}),
