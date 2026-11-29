@@ -22,3 +22,4 @@ module.exports={
 module.exports.OLD={age:72,fig:'slim',shape:'oval',hair:'balding',hairCol:'#bbb',outfit:'cardigan',top:'#6a7a5a',pants:'#4a4a3a',shoe:'#3a2a1a',acc:'glasses',cane:true};
 module.exports.KID={age:12,fig:'boy',shape:'round',hair:'messy',hairCol:'#3a2a1e',outfit:'hoodie2',top:'#d14b3a',pants:'#2a2a34'};
 module.exports.NUR={age:38,fig:'girl',shape:'round',hair:'bun2',hairCol:'#3a2a2a',outfit:'scrubs',top:'#6aa8d8',pants:'#6aa8d8',shoe:'#eee'};
+module.exports.STR={age:40,fig:'slim',shape:'oval',hair:'beanie',hairCol:'#444',outfit:'coat',top:'#8a7a58',pants:'#5a4a38',shoe:'#3a2a1a',acc:'stubble+scarf'};
