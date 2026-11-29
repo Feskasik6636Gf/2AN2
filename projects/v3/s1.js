@@ -1,0 +1,62 @@
+const {S,A,I,cl,co,md,fl}=require('./lib');
+const C=require('./cast');
+const h=(slot,o={})=>A('h',C.Y,slot,o);
+const a=(slot,o={})=>A('a',C.AM,slot,o);
+const mk=(id,ch)=>(slot,o={})=>A(id,ch,slot,o);
+const cash=mk('c',C.CASH),suit=mk('s',C.SUIT),res=mk('r',C.RES),mom=mk('m',C.MOM),cap=mk('p',C.CAP),ben=mk('b',C.BEN),kid=mk('k',C.KID),str=mk('t',C.STR);
+const N=n=>({neon:'DAY '+n});
+module.exports=[
+// ===== 0:00 холодное открытие: день 11, продуктовая очередь =====
+S(0,'supermarket',cl('h',1.7,2.0),[h(0,{moods:[[0,'worry']],reacts:[[.5,'tremble']],gestures:[[0,'idle']]})],{...N(11),thinks:[[3,-1,'Why am I not having fun?','h']]}),
+I(1,{type:'tv',title:'TRUE CRIME',ticker:'PODCASTS · DOCUMENTARIES · MOVIES',channel:'DOC TV',live:true}),
+S(2,'livingRoom','pull',[h(0,{pose:'sit',moods:[[0,'wow']],gestures:[[0,'idle']]})],{tags:[[.4,2.8,'MIDNIGHT · LIGHTS OFF',{actor:'h',dx:140,dy:-200}]]}),
+S(3,'studio',cl('s',1.6,1.9),[suit(0,{moods:[[0,'smug']],gestures:[[0,'crossed']]})],{neon:'GENIUS',neonActor:'s',neonColor:'#8ab4ff',fx:[[.6,'sparkles',{target:'s'}]]}),
+S(4,'supermarket','panR',[h(0,{moods:[[0,'smug'],[1.8,'worry']],gestures:[[0,'idle']]})],N(11)),
+S(5,'supermarket',md('h',1.2,1.4),[h(0,{moods:[[0,'tired']]}),cash(1,{moods:[[0,'worry']],gestures:[[0,'talk']]})],{says:[[5,-1,'You look exhausted.','c']],...N(11)}),
+I(6,{type:'note',lines:['SLEEP SINCE','THE FIRST NIGHT:','3 HOURS']}),
+S(7,'supermarket',cl('h',2.0,2.3),[h(0,{moods:[[0,'fear']],gestures:[[0,'fists']],reacts:[[.4,'tremble']]})],N(11)),
+S(8,'supermarket',{move:'punch',zoom:[1.1,1.35],follow:'h'},[h(0,{moods:[[0,'fear'],[1.2,'shock']],reacts:[[1.2,'jump']]})],{sfx:[[1.2,'ding',.8]],fx:[[1.3,'exclaim',{target:'h'}]],tags:[[1.3,3.2,'DING-DONG',{actor:'h',dx:140,dy:-210}]],...N(11)}),
+I(9,{type:'note',lines:['THE HARD PART','IS OVER?'],cross:true}),
+S(10,'meetingRoom','pull',[a([-1.6,3.4],{pose:'sit',moods:[[0,'worry']]}),h([1.6,3.6],{pose:'sit',moods:[[0,'fear']]})],{titles:[[.1,2.8,'DAY 40',{y:190,color:'#ffd24a'}]]}),
+S(11,'meetingRoom',cl('a',1.7,2.0),[a([-1.6,3.4],{pose:'sit',moods:[[0,'sad']],gestures:[[0,'talk']]}),h([1.6,3.6],{pose:'sit',moods:[[0,'fear']]})],{says:[[12,-1,'One thing destroys people like you.','a']],fx:[[3.4,'cross',{target:'a'}]]}),
+S(12,'rainyNight','panL',[h([-.6,6],{moods:[[0,'worry']],moves:[{t0:.2,t1:2.6,to:[1.4,6.2]}]})],{thinks:[[0,-1,'It is already starting...','h']],...N(11)}),
+I(13,{type:'note',lines:['REMEMBER','HER NAME:','AMARA OKAFOR']}),
+S(14,'cityNight','push',[h(0,{moods:[[0,'shock']]})],{titles:[[.1,1.9,'FIRST, A WARNING',{y:200,color:'#e5262d'}]]}),
+S(15,'livingRoom',cl('h',1.8,2.1),[h(0,{pose:'sit',moods:[[0,'worry']],gestures:[[0,'handsFace']]})],{fx:[[.5,'stamp',{target:'h'}]],tags:[[.3,1.4,'NOT SHOWN',{actor:'h',dx:140,dy:-180}]]}),
+S(16,'cinema','pull',[h(0,{pose:'sit',moods:[[0,'disgust']],facing:[[0,1]]})],{fx:[[1.5,'cross',{target:'h'}]]}),
+I(17,{type:'tv',title:'THE END',ticker:'AFTERWARD? THE PART MOVIES SKIP',channel:'CINEMA',live:false}),
+S(18,'cinema',md('h',1.15,1.3),[h(0,{pose:'sit',moods:[[0,'smug']],gestures:[[0,'idle']]})],{titles:[[.1,2,'THE MYTH',{y:200,color:'#ffd24a'}]]}),
+S(19,'studio',cl('s',1.7,2.0),[suit(0,{moods:[[0,'smug']],gestures:[[0,'hips']]})],{fx:[[1,'bulb',{target:'s'}]],thinks:[[0,-1,'Smarter than the police','s']]}),
+S(20,'scienceLab',md('r',1.2,1.45),[res(0,{moods:[[0,'wow']],gestures:[[0,'think']]})]),
+S(21,'scienceLab','panR',[res(0,{moods:[[0,'sleepy']],prop:'book'})],{fx:[[1,'zzz',{target:'r'}]],tags:[[.3,2.6,'REAL CASES: BORING',{actor:'r',dx:140,dy:-200}]]}),
+S(22,'streetDay','push',[h(0,{moods:[[0,'shy']]})],{crowd:{x:[-5,5],z:[7,11],n:14,blurFar:6},tags:[[.3,2.8,'THE TYPICAL OFFENDER',{actor:'h',dx:150,dy:-220}]]}),
+S(23,'parkingLot','track',[h([-1.6,5],{moods:[[0,'calm']],moves:[{t0:.2,t1:3,to:[1.6,5.2]}]})],{tags:[[.3,1.6,'REGULAR JOB',{actor:'h',dx:140,dy:-220}],[1.7,3.2,'REGULAR CAR',{actor:'h',dx:-160,dy:-160}]]}),
+S(24,'streetDay',cl('h',1.9,2.3),[h(0,{moods:[[0,'shy']]})],{tags:[[.3,2.4,'FORGETTABLE FACE',{actor:'h',dx:150,dy:-200}]]}),
+S(25,'cityNight',cl('h',1.8,2.1),[h(0,{moods:[[0,'sad']],gestures:[[0,'handsFace']]})],{fx:[[.8,'gloom',{target:'h'}]],tags:[[.4,2.6,'A HOLE',{actor:'h',dx:140,dy:-190}]]}),
+I(26,{type:'note',lines:['A MISSING','PIECE']}),
+I(27,{type:'counter',from:100,to:1,prefix:'< ',label:'% OF MURDERS',icon:'money'}),
+S(28,'mall','pull',[],{crowd:{x:[-5,5],z:[5,10],n:26,blurFar:8}}),
+S(29,'mall','panR',[],{crowd:{x:[-5,5],z:[5,10],n:22,blurFar:8},tags:[[.5,3,'NEVER HURT ANYONE',{xy:[900,540],dx:100,dy:-160}]]}),
+S(30,'ceoOffice',md('s',1.2,1.4),[suit(0,{moods:[[0,'joy']],gestures:[[0,'money']]})],{tags:[[.3,2.6,'THEY RUN COMPANIES',{actor:'s',dx:150,dy:-220}]]}),
+S(31,'classroom','panL',[res(0,{moods:[[0,'joy']],gestures:[[0,'point']]})],{tags:[[.3,2.4,'THEY TEACH CLASSES',{actor:'r',dx:150,dy:-220}]]}),
+S(32,'rainyNight','pull',[h(0,{moods:[[0,'sad']],reacts:[[1.5,'slump']]})],{neon:'ONE MAN',neonColor:'#8ab4ff'}),
+S(33,'rainyNight',cl('h',1.9,2.2),[h(0,{moods:[[0,'cry']]})],{fx:[[.5,'tears',{target:'h'}]]}),
+// ===== День 2: утро после =====
+S(34,'bedroom','pull',[h(0,{pose:'lie',poses:[[1.2,'sit']],moods:[[0,'sleepy'],[1.4,'smug']]})],N(2)),
+S(35,'bedroom',cl('h',1.6,1.9),[h(0,{pose:'sit',moods:[[0,'smug'],[1.8,'fear']]})],{fx:[[2.6,'dollyZoom',{}]],...N(2)}),
+S(36,'kitchen','panR',[h(0,{moods:[[0,'wow'],[1.5,'sad']],prop:'coffee',moves:[{t0:.2,t1:2.8,to:[.2,4.8]}]})],N(2)),
+I(37,{type:'timeline',from:'DAY 1',marks:[[.3,'DAY 2','#e5262d']],span:[.3,.3],spanLabel:''}),
+S(38,'kitchen',cl('h',1.8,2.1),[h(0,{moods:[[0,'sad']]})],{fx:[[1.2,'question',{target:'h'}]],thinks:[[3,-1,'Who was I?','h']],...N(2)}),
+S(39,'bathroom',cl('h',1.7,2.0),[h(0,{moods:[[0,'sad']],gestures:[[0,'idle']]})],{fx:[[.6,'gloom',{target:'h'}]],thinks:[[0,-1,'Nobody there.','h']]}),
+I(40,{type:'phone',mode:'call',caller:'MOM'}),
+S(41,'kitchen',cl('m',1.7,1.95),[mom(0,{moods:[[0,'worry']],gestures:[[0,'phone']]})],{says:[[0,-1,'You sound strange.','m']]}),
+I(42,{type:'phone',mode:'chat',title:'Mom',msgs:[[.3,'I\'m just tired','me'],[1.5,'Come over Sunday','them']]}),
+S(43,'kitchen','push',[mom(0,{moods:[[0,'joy']],gestures:[[0,'talk']]})],{says:[[0,5,'I\'ll make the soup.','m']],fx:[[1.8,'hearts',{target:'m'}]]}),
+S(44,'kitchen','pull',[h(0,{pose:'floor',moods:[[0,'sad']]})],{sfx:[[.2,'clockTick',.7]],tags:[[.5,3.4,'20 MINUTES',{actor:'h',dx:150,dy:-170}]],...N(2)}),
+S(45,'livingRoom',md('h',1.15,1.3),[h(0,{moods:[[0,'smug'],[2.4,'worry']],gestures:[[0,'think']]})],{thinks:[[5,-1,'One lie is easy.','h']],...N(5)}),
+I(46,{type:'phone',mode:'chat',title:'Unknown',msgs:[[.2,'Where were you Tuesday?','them'],[1.5,'Working late.','me'],[2.8,'Which job?','them']]}),
+S(47,'office','track',[h(0,{moods:[[0,'fear']],reacts:[[1,'flinch']]}),cap(1,{moods:[[0,'angry']],gestures:[[0,'point']]})],{says:[[0,3,'Why did you leave early?','p']],fx:[[2,'sweat',{target:'h'}]],...N(7)}),
+S(48,'office',cl('h',1.8,2.1),[h(0,{moods:[[0,'fear']]})],{fgHeads:[[-3,2.4],[1.8,2.6,true]],fgBlur:12,fx:[[.5,'question',{target:'h'}]],...N(7)}),
+S(49,'bedroom','push',[h(0,{pose:'lie',moods:[[0,'worry']]})],{thinks:[[7,-1,'Cousin. Boss. Neighbor...','h']],...N(7)}),
+I(50,{type:'note',lines:['A COUSIN','A BOSS','A NEIGHBOR']}),
+];
