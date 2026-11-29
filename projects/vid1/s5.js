@@ -41,7 +41,7 @@ S(207,'streetDay',{move:'push',zoom:[2.3,2.7],focus:[960,940],bgBlur:3},[h([0,5.
 S(208,'kitchen','push',[h(0,{moods:[[0,'calm']],gestures:[[0,'shrug']]})],{tags:[[.2,1.0,'NO BOX',{xy:[1100,700],dx:0,dy:-110}]]}),
 S(209,'kitchen',cl('h',1.7,2.0),[h(0,{moods:[[0,'smug']],gestures:[[0,'shrug']]})]),
 S(210,'carnival','pull',[h([0,5.4],{gestures:[[0,'match']],moods:[[0,'evil']]})],{neon:true,fx:[[1.6,'fire',{target:'h'}]],crowd:{x:[-6,6],z:[7,12],n:44,blurFar:8}}),
-I(211,{type:'note',lines:['MONEY','= A STORY WE TELL','TO MAKE TRUST EASIER']},{cam:'push'}),
+I(211,{type:'note',lines:['MONEY IS','A STORY WE','TELL TO MAKE','TRUST EASIER']},{cam:'push'}),
 S(212,'cafeInside','push',[h(0,{gestures:[[0,'think']],moods:[[0,'wow']]})],{neon:true}),
 S(213,'cafeInside',{move:'pull',zoom:[1.3,1.0]},[h([0,4.6],{gestures:[[0,'hugOpen']],moods:[[0,'love']]})],{neon:true,crowd:{x:[-3,3],z:[6,9],n:30}}),
 S(214,'cafeInside',{move:'hold',zoom:[1.8,1.85],follow:'h',bgBlur:3},[h(0,{moods:[[0,'worry']],gestures:[[0,'idle']]})]),

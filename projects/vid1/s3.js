@@ -3,7 +3,7 @@ const C=require('./cast');
 const h=(slot,o={})=>A('h',C.H,slot,o);
 module.exports=[
 S(88,'streetDay','push',[A('n1',C.N1,[-1.6,5.8],{moods:[[0,'smug']],gestures:[[0,'talk']]}),A('n2',C.N2,[-.2,6],{moods:[[0,'wow']]}),h([1.8,5.6],{moods:[[0,'shy']],gestures:[[0,'pocket']]})],{thinks:[['if','morning','Did you hear?','n1']]}),
-I(89,{type:'note',lines:['REPUTATION','= THE THING YOU SPEND']},{cam:'push'}),
+I(89,{type:'note',lines:['REPUTATION','IS WHAT YOU','SPEND']},{cam:'push'}),
 S(90,'cafeInside',cl('h',1.7,2.0),[h(0,{moods:[[0,'smug']],gestures:[[0,'hips']]})],{neon:true,fx:[[.5,'sparkles',{target:'h'}]]}),
 S(91,'cafeInside',{move:'push',zoom:[1.5,1.7],focus:[900,640]},[h(0,{moods:[[0,'smug']],gestures:[[0,'flex']],reacts:[[2.6,'nod']]})],{neon:true}),
 I(92,{type:'counter',from:0,to:33,label:'% OF THE TOWN OWES YOU',dur:1.6},{cam:'push'}),
@@ -41,8 +41,8 @@ S(121,'assembly','pull',[h([0,13.5],{moods:[[0,'fear']]})],{crowd:{x:[-6,6],z:[9
 S(122,'kitchen',cl('h',1.7,2.0),[h(0,{moods:[[0,'evil']],gestures:[[0,'think']]})],{neon:true}),
 S(123,'rooftopNight',{move:'pull',zoom:[1.5,1.0],follow:'h'},[h(0,{moods:[[0,'evil']],gestures:[[0,'hips']]})],{neon:true,neonColor:'#e5262d'}),
 S(124,'cityNight','push',[h(0,{moods:[[0,'smug']],gestures:[[0,'crossed']]})],{neon:true,neonColor:'#e5262d',thinks:[['he','day','Every favor. Today.','h']]}),
-S(125,'cityNight',cl('h',1.8,2.1),[h(0,{moods:[[0,'evil']]})],{fx:[[.1,'priceTag',{target:'h'}]]}),
-I(126,{type:'note',lines:['WHO OWNS THE DEBTS','OWNS THE TOWN']},{cam:'push'}),
+S(125,'cityNight',cl('h',1.8,2.1),[h(0,{moods:[[0,'evil']]})],{thinks:[[null,null,'My price.','h']]}),
+I(126,{type:'note',lines:['WHO OWNS','THE DEBTS','OWNS THE TOWN']},{cam:'push'}),
 S(127,'kitchen',{move:'hold',zoom:[1.3,1.3],follow:'h'},[h(0,{pose:'sit',moods:[[0,'worry']],gestures:[[0,'think']]})]),
 S(128,'cafeInside','panR',[h([-.8,4.6],{gestures:[[0,'loaves']],moods:[[0,'tired']],reacts:[[1.2,'slump']]}),A('r',C.RUV,[1,4.7],{moods:[[0,'smug']],gestures:[[0,'crossed']]})],{neon:true}),
 S(129,'cafeInside',md('h',1.2,1.4),[h(0,{gestures:[[0,'loaf']],moods:[[0,'tired']],reacts:[[1.5,'nod']]})],{neon:true,fx:[[.1,'timer',{target:'h'}]]}),

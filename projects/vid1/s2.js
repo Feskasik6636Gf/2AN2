@@ -8,7 +8,7 @@ I(45,{type:'tv',title:'THE MONEY STORY',ticker:'BARTER → COINS → BANKS ... P
 S(46,'farm','pull',[A('f',C.FARM,[-1,6],{gestures:[[0,'loaf']],moods:[[0,'joy']]}),A('f2',C.ISL2,[1,6.1],{gestures:[[0,'loaf']],moods:[[0,'joy']]})],{tags:[[.4,2.6,'GOAT ⇄ CHICKEN',{actor:'f',dx:120,dy:-200}]]}),
 S(47,'farm',md('f',1.2,1.4),[A('f',C.FARM,[-.4,6],{gestures:[[0,'coin']],moods:[[0,'wow']],reacts:[[.4,'jump']]})],{fx:[[.4,'sparkles',{target:'f'}]]}),
 S(48,'library','push',[A('p',C.SCRIBE,0,{gestures:[[0,'book']],moods:[[0,'smug']],talk:[[0,2.2]]})],{tags:[[.3,2.3,'DAVID GRAEBER · ANTHROPOLOGIST',{actor:'p',dx:-120,dy:-190}]]}),
-I(49,{type:'note',lines:['NOBODY EVER FOUND','A BARTER-ONLY SOCIETY'],cross:true},{cam:'push'}),
+I(49,{type:'note',lines:['NOBODY FOUND','A BARTER-ONLY','SOCIETY'],cross:true},{cam:'push'}),
 S(50,'suburbs','pull',[A('n1',C.N1,[-2.4,5.8],{gestures:[[0,'wave']],moods:[[0,'joy']]}),A('n2',C.N2,[-.4,6],{gestures:[[0,'cheer']],moods:[[0,'joy']]}),A('n3',C.N3,[1.8,5.9],{gestures:[[0,'wave2']],moods:[[0,'laugh']]})],{crowd:{x:[-5,5],z:[8,12],n:10}}),
 S(51,'farm','punch',[A('f',C.FARM,[-.9,6],{gestures:[[0,'hug']],moods:[[0,'love']]}),A('f2',C.ISL2,[.9,6.1],{gestures:[[0,'hug']],moods:[[0,'joy']]})],{titles:[[.05,.55,'TRUST',{y:200,color:'#ffd24a'}],[.55,1.05,'FAVORS',{y:200,color:'#7bd88f'}],[1.05,1.55,'DEBT',{y:200,color:'#e5262d'}]]}),
 I(52,{type:'timeline',from:'SUMER',marks:[[.12,'5,000 YEARS AGO','#e5262d'],[.94,'TODAY','#3a8af0']],span:[.12,.94],spanLabel:'ANCIENT SUMER'},{cam:'pull'}),

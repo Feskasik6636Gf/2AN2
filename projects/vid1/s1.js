@@ -41,7 +41,7 @@ S(31,'garage',fl('h','panL'),[h([1.4,4.7],{gestures:[[0,'loaves']],moods:[[0,'ti
 S(32,'farm','panR',[h([-1.2,6],{gestures:[[0,'loaves']],moods:[[0,'worry']]}),A('f',C.FARM,[.9,6.1],{gestures:[[0,'crossed']],moods:[[0,'smug']]})],{tags:[[1.6,3.2,'WANTS: EGGS',{actor:'f',dx:110,dy:-210}]]}),
 S(33,'farm',cl('h',1.7,2.0),[h([-.2,6],{gestures:[[0,'shrug']],moods:[[0,'sad']]})],{fx:[[.6,'sweat',{target:'h'}]]}),
 S(34,'farm','push',[h([-.8,6],{gestures:[[0,'loaves']],moods:[[0,'joy']]}),A('f',C.FARM,[.9,6.1],{gestures:[[0,'loaf']],moods:[[0,'joy']]})],{tags:[[.2,1.3,'BREAD → CHICKEN',{xy:[800,420],dx:30,dy:-60}]]}),
-I(35,{type:'note',lines:['BREAD → CHICKEN','CHICKEN → THREAD','THREAD → A PROMISE']},{cam:'pull'}),
+I(35,{type:'note',lines:['BREAD→CHICKEN','CHICKEN→THREAD','THREAD→PROMISE']},{cam:'pull'}),
 S(36,'parkSunset',cl('h',1.7,2.0),[h([-.2,5],{gestures:[[0,'think']],moods:[[0,'wow']]})],{thinks:[[null,null,'A promise.','h']]}),
 S(37,'parkSunset',{move:'track',follow:'h',zoom:[1.15,1.28]},[h([-3,5.2],{moods:[[0,'tired']],moves:[{t0:.2,t1:3.9,to:[2.6,5.3]}]})],{tags:[[.5,3,'BAREFOOT',{actor:'h',dx:110,dy:60}]]}),
 // ---------- Ада ----------

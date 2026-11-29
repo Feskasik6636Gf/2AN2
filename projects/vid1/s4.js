@@ -13,7 +13,7 @@ S(137,'carnival',cl('h',1.7,2.0),[h([0,5.4],{Y:.7,gestures:[[0,'hugOpen']],moods
 // ---------- Вавилон ----------
 I(138,{type:'timeline',from:'BABYLON',marks:[[.5,'ANCIENT BABYLON','#e5262d']],span:null},{cam:'push'}),
 S(139,'desert','push',[A('k',C.KING,[-.1,5],{gestures:[[0,'cheer']],moods:[[0,'smug']]})],{crowd:{x:[-5,5],z:[8,12],n:14},tags:[[.3,2,'CLEAN SLATE',{actor:'k',dx:130,dy:-230}]],fx:[[1.1,'stamp',{target:'k'}]]}),
-I(140,{type:'note',lines:['DEBTS: WIPED OUT','SLAVES: FREED','FIELDS: RETURNED']},{cam:'push'}),
+I(140,{type:'note',lines:['DEBTS: WIPED','SLAVES: FREED','FIELDS: BACK']},{cam:'push'}),
 S(141,'desert','pull',[A('k',C.KING,[0,5],{gestures:[[0,'hugOpen']],moods:[[0,'joy']]}),A('f',C.FARM,[-1.9,5.2],{gestures:[[0,'cheer']],moods:[[0,'joy']]}),A('f2',C.ISL2,[2,5.3],{gestures:[[0,'cheer']],moods:[[0,'laugh']]})],{crowd:{x:[-5,5],z:[8,12],n:20}}),
 S(142,'kitchen',{move:'hold',zoom:[1.8,1.85],follow:'h',bgBlur:3},[h(0,{moods:[[0,'worry']]})],{thinks:[[null,null,'Start again.','h']]}),
 S(143,'carnival','punch',[h([-.5,5.4],{gestures:[[0,'match']],moods:[[0,'evil']]})],{neon:true,fx:[[1.2,'fire',{target:'h'}]],crowd:{...sq,n:30}}),
