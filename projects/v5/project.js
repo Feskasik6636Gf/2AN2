@@ -1,4 +1,5 @@
 // «What if every animal vanished» — озвучка voice.wav (паузы сокращены, длинные драматические оставлены). Английский текст.
+global.__NO_ANIMALS=true; // в мире без животных: убираем коров, уток, чаек из сцен
 const {words}=require('./lib');
 const fs=require('fs');
 let shots=[];for(const f of ['s1','s2','s3','s4'])shots=shots.concat(require('./'+f));
