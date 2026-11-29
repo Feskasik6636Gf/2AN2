@@ -5,7 +5,7 @@ const A=require('./anim.js');const {FX}=require('./fx.js');const CH=require('./c
 const {HP}=require('./props.js');const P3=require('./props3d.js');const {crowdReal,fgHeads}=require('./crowd.js');
 const X=require('./extras.js');
 const W=1920,H=1080;let CUR={words:null,total:0};
-const {L3}=require('./sets3.js');const {L4}=require('./sets4.js');const {L5}=require('./sets5.js');const {L6}=require('./sets6.js');const {L7}=require('./sets7.js');
+const {L3}=require('./sets3.js');const {L4}=require('./sets4.js');const {L5}=require('./sets5.js');const {L6}=require('./sets6.js');const {L7}=require('./sets7.js');const {L8}=require('./sets8.js');
 const LOC={...SETS,...L2,...L3,...L4,...L5,...L6};LOC.suburbs=L3.road; // detailed versions replace the flat ones
 // extra sets built from props3d
 LOC.busStop=()=>{const C=S.Cam({vx:960,PH:620});const sky=`<defs><linearGradient id="skyb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ac0e8"/><stop offset="1" stop-color="#e8f0f4"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#skyb)"/>`;
@@ -19,7 +19,7 @@ LOC.nightSuburb=()=>{const C=S.Cam({vx:960,PH:520});let bg=`<defs><linearGradien
 LOC.assembly=()=>{const C=S.Cam({vx:960,PH:560});let bg=S.rectFloor(C,-8,8,1,16,'#c8a878','none',0)+S.rectBack(C,16,-8,8,0,6,'#e8d8c0')+S.rectSide(C,-8,1,16,0,6,'#dccab0')+S.rectSide(C,8,1,16,0,6,'#dccab0')+S.poly([C.P(-8,6,1),C.P(8,6,1),C.P(8,6,16),C.P(-8,6,16)],'#f2ece0');
  bg+=S.box(C,{x0:-4,x1:4,y0:0,y1:.9,z0:13,z1:16},{front:'#8a5a3a',top:'#a8784e'})+S.rectBack(C,16,-2.6,2.6,2.6,5,'#2a3a6a')+S.rectBack(C,15.99,-2.3,2.3,2.8,4.8,'#3a5a9a');
  return {C,bg,fg:'',spots:[[0,14.2],[1,14.4]],rim:'#ffd59a',cast:[1,.15],grade:['#fff0d8',.55],amb:'ambCrowd'};};
-Object.assign(LOC,L3,L4,L5,L6,L7);LOC.suburbs=L3.road; // detailed versions always win over legacy sets defined above
+Object.assign(LOC,L3,L4,L5,L6,L7,L8);LOC.suburbs=L3.road; // detailed versions always win over legacy sets defined above
 const AMB={classroom:'ambSchool',hallway:'ambSchool',cafeteria:'ambCrowd',schoolGym:'ambCrowd',library:'ambRoom',bedroom:'ambNight',kitchen:'ambRoom',office:'ambOffice',meetingRoom:'ambOffice',ceoOffice:'ambOffice',streetDay:'ambStreet',cityNight:'ambNight',parkSunset:'ambNature',forest:'ambNature',rainyNight:'ambRain',mall:'ambCrowd',concertStage:'ambCrowd',nightclub:'ambCrowd',airport:'ambCrowd',stadium:'ambCrowd',carnival:'ambCrowd',schoolYard:'ambStreet',beach:'ambNature',farm:'ambNature',mountains:'ambNature',suburbs:'ambStreet',snowStreet:'ambStreet',lockerRoom:'ambSchool',hospitalRoom:'ambRoom',hospitalHall:'ambOffice',supermarket:'ambCrowd',convenience:'ambRoom',cafeInside:'ambCrowd',restaurant:'ambCrowd',fastFood:'ambCrowd',cinema:'ambRoom',bank:'ambOffice',policeStation:'ambOffice',jailCell:'ambRoom',courtroom:'ambOffice',studio:'ambRoom',barbershop:'ambRoom',pharmacy:'ambRoom',hotelLobby:'ambOffice',subway:'ambCrowd',recordStore:'ambRoom',basketball:'ambStreet',desert:'ambNature',parkingLot:'ambStreet',gasStation:'ambStreet',rooftopNight:'ambNight',bridge:'ambStreet',playground:'ambNature',harbor:'ambNature',alley:'ambNight',moon:'ambNight',spaceStation:'ambOffice',busStop:'ambStreet',nightSuburb:'ambNight',assembly:'ambCrowd',bathroom:'ambRoom',teenRoomDay:'ambRoom',garage:'ambRoom',attic:'ambRoom',basement:'ambRoom',diningEvening:'ambRoom',homeGym:'ambRoom',principalOffice:'ambOffice',nurseRoom:'ambRoom',scienceLab:'ambSchool',musicRoom:'ambSchool',livingRoom:'ambRoom'};
 const SCREEN=new Set(['flash','speedLines','slowmo','counter','statBar','wordSlam','typewriter','stamp','underline','glitchText','chapter','notification','likes','progressBar','nameTag','timer','confetti','fireworks','rain','lightning','snowfall','bubbles','vhsRewind','coinRain','billRain']);
 const FXI=Object.fromEntries(FX.map(e=>[e.id,e]));
@@ -42,6 +42,7 @@ const G={
  match:{arms:[[6,0,16,0,0],[28,-34,30,-104,-8]],prop:'match',side:1,handR:'grip'},
  shoe:{arms:[[6,0,16,0,0],[30,-30,30,-92,-8]],prop:'shoe',side:1,handR:'grip'},
  box:{arms:[[34,-10,-40,-70,0],[34,-10,-40,-70,0]],prop:'box',side:1,hand:'grip'},
+ mirror:{arms:[[6,0,16,0,0],[30,-40,40,-100,-10]],prop:'mirror',side:1,handR:'grip'},
  book:{arms:[[6,0,16,0,0],[30,-30,20,-90,0]],prop:'book',side:1,handR:'grip'},
  shrug:{arms:[[30,-20,60,-60,30],[30,-20,60,-60,-30]],hand:'open'},
  think:{arms:[[6,0,16,0,0],[20,-40,-34,-128,0]],handR:'fist'},
