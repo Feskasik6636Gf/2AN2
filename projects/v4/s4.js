@@ -28,7 +28,7 @@ S(203,'scienceLab','pull',[baby(0,{moods:[[0,'cry']]}),gab(1,{moods:[[0,'love']]
 S(204,'scienceLab',cl('h',1.8,2.1),[h(0,{moods:[[0,'love'],[1.2,'cry']]})],{fx:[[.4,'tears',{target:'h'}]],thinks:[[0,-1,'I didn\'t ask them to.','h']]}),
 // ===== Год 27 =====
 S(205,'hospitalHall',cl('h',1.7,2.0),[h(0,{moods:[[0,'joy']],gestures:[[0,'idle']]})],{tags:[[.2,1.2,'IT\'S AFTER A LOT OF PEOPLE',{actor:'h',dx:150,dy:-230}]],titles:[[1.4,2.6,'YEAR 27',{y:190,color:'#ffd24a'}]]}),
-I(206,{type:'counter',from:0,to:412,label:'GIRLS IN THE WORLD',icon:'play'}),
+I(206,{type:'counter',from:0,to:412,label:'GIRLS IN THE WORLD'}),
 S(207,'schoolYard','pull',[gl1([-1.4,5],{moods:[[0,'joy']],gestures:[[0,'wave']]}),gl2([.2,5.2],{moods:[[0,'laugh']]}),gl3([1.6,5],{moods:[[0,'joy']]})],{tags:[[.3,1.6,'THE FIRST GENERATION',{actor:'p',dx:150,dy:-230}]]}),
 S(208,'playground','panR',[gl1([-1.6,5],{moods:[[0,'angry']],gestures:[[0,'fists']]}),gl2([0,5.2],{moods:[[0,'evil']]}),gl3([1.6,5],{moods:[[0,'smug']],gestures:[[0,'crossed']]})],{tags:[[.3,3,'LOUD · STUBBORN · IMPOSSIBLE TO IMPRESS',{actor:'q',dx:150,dy:-230}]]}),
 S(209,'playground','push',[gl2([0,5.2],{moods:[[0,'love']],gestures:[[0,'cheer']]})],{crowd:{x:[-5,5],z:[7,10],n:12,blurFar:9},tags:[[.3,2.6,'LOVED BY 10,000 UNCLES',{actor:'q',dx:150,dy:-230}]]}),
