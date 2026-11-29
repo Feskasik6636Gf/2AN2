@@ -41,6 +41,9 @@ function catSvg(C,X,Z,o={}){
  }
  return `<g transform="translate(${f(x)},${f(y)}) scale(${fl},1)">${s}</g>`;}
 // сцена с добавленным фоном: withBg('suburbs',C=>svg)
+const D2=require('../../engine/detail2.js');
+// стулья под сидящими (поза sit рисует только посадку): seats('meetingRoom',[[x,z],...])
+function seats(name,pts,col){return withBg(name,Cm=>pts.map(p=>D2.chair(Cm,p[0],p[1]+.05,{col:col||'#3a4a6a'})).join(''));}
 function withBg(name,fn,spots){return ()=>{const r=D.LOC[name]();r.bg+=fn(r.C);if(spots)r.spots=spots;return r;};}
 
 const spotsCache={};
@@ -71,4 +74,4 @@ function S(id,set,cam,actors,x={}){
 }
 // вставка (без локации)
 const I=(id,insert,x={})=>({...S(id,undefined,x.cam||'push',[],x),set:undefined,insert});
-module.exports={catSvg,withBg,words,P,S,A,I,cl,co,md,fl,startOf,durOf,wIdx,TOTAL};
+module.exports={catSvg,withBg,seats,words,P,S,A,I,cl,co,md,fl,startOf,durOf,wIdx,TOTAL};

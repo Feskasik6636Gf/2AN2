@@ -1,5 +1,6 @@
-const {S,A,I,cl,co,md,fl}=require('./lib');
+const {seats,S,A,I,cl,co,md,fl}=require('./lib');
 const C=require('./cast');
+const meet=seats('meetingRoom',[[-1,4.6],[1,4.6]]);const lr=seats('livingRoom',[[-.6,4.3]]);const cafe=seats('cafeInside',[[-.6,4.5],[.7,4.7]]);const off=seats('office',[[-.6,4.5]]);const hosp=seats('hospitalHall',[[-.6,4.5],[.7,4.7]]);
 const y=(slot,o={})=>A('y',C.Y,slot,o);
 const am=(slot,o={})=>A('a',C.AM,slot,o);
 const ca=(slot,o={})=>A('c',C.CASH,slot,o);
@@ -13,7 +14,7 @@ module.exports=[
 S(0,'supermarket','pull',[y(0,{moods:[[0,'tired']],gestures:[[0,'idle']]}),ca(1,{moods:[[0,'calm']]})],{...Q,titles:[[.3,2.8,'DAY 11',{y:190,color:'#e5262d'}]]}),
 S(1,'supermarket',cl('y',1.8,2.2),[y(0,{moods:[[0,'sad']],reacts:[[.4,'slump']]})],Q),
 I(2,{type:'tv',title:'TRUE CRIME · EPISODE 214',ticker:'THE KILLER NEXT DOOR',channel:'PODCAST',live:false},{cam:'push'}),
-S(3,'livingRoom','pull',[y(0,{pose:'sit',moods:[[0,'wow']],gestures:[[0,'idle']]})],{tags:[[.4,2.6,'MIDNIGHT · LIGHTS OFF',{actor:'y',dx:150,dy:-220}]]}),
+S(3,lr,'pull',[y([-.6,4.3],{pose:'sit',moods:[[0,'wow']],gestures:[[0,'idle']]})],{tags:[[.4,2.6,'MIDNIGHT · LIGHTS OFF',{actor:'y',dx:150,dy:-220}]]}),
 I(4,{type:'tv',title:'THE GENIUS',ticker:'CALM · UNTOUCHABLE',channel:'CINEMA 1',live:false},{cam:'punch'}),
 I(5,{type:'note',lines:['CALM','UNTOUCHABLE','A GENIUS']},{cam:'push'}),
 S(6,'studio','push',[su(0,{moods:[[0,'smug']],gestures:[[0,'crossed']]})],{tags:[[.4,2.8,'THE MOVIE KILLER',{actor:'s',dx:150,dy:-230}]]}),
@@ -26,12 +27,12 @@ S(12,'supermarket','punch',[y(0,{moods:[[0,'shock']],reacts:[[1.2,'flinch']]}),c
 S(13,'supermarket',cl('y',1.7,2.0),[y(0,{moods:[[0,'shock'],[1.4,'worry']],reacts:[[.3,'jump']]})],{tags:[[.3,1.8,'EGGS',{actor:'y',dx:140,dy:120}]]}),
 I(14,{type:'note',lines:['THE HARD PART','IS OVER?'],cross:true},{cam:'push'}),
 I(15,{type:'timeline',from:'DAY 11',marks:[[.08,'DAY 11','#e8862b'],[.9,'DAY 40','#e5262d']],span:[.08,.9],spanLabel:'29 DAYS'},{cam:'push'}),
-S(16,'meetingRoom','pull',[y(0,{pose:'sit',moods:[[0,'fear']]}),am(1,{pose:'sit',moods:[[0,'calm']],talk:[[.3,3.6]]})],{...Q,tags:[[.3,2.6,'AMARA OKAFOR',{actor:'a',dx:130,dy:-240}]]}),
-S(17,'meetingRoom',cl('a',1.7,2.0),[y(0,{pose:'sit',moods:[[0,'worry']]}),am(1,{pose:'sit',moods:[[0,'smug']],talk:[[0,3.5]]})],{tags:[[2.6,4,'REMEMBER HER NAME',{actor:'a',dx:130,dy:-240}]]}),
+S(16,meet,'pull',[y([-1,4.6],{pose:'sit',moods:[[0,'fear']]}),am([1,4.6],{pose:'sit',moods:[[0,'calm']],talk:[[.3,3.6]]})],{...Q,tags:[[.3,2.6,'AMARA OKAFOR',{actor:'a',dx:130,dy:-240}]]}),
+S(17,meet,cl('a',1.7,2.0),[y([-1,4.6],{pose:'sit',moods:[[0,'worry']]}),am([1,4.6],{pose:'sit',moods:[[0,'smug']],talk:[[0,3.5]]})],{tags:[[2.6,4,'REMEMBER HER NAME',{actor:'a',dx:130,dy:-240}]]}),
 S(18,'policeStation','push',[am(0,{moods:[[0,'worry']],gestures:[[0,'think']]})],{tags:[[.5,3.2,'THE ONLY REASON',{actor:'a',dx:130,dy:-240}]]}),
 I(19,{type:'note',lines:['WE WON\'T SHOW','WHAT YOU DID']},{cam:'push'}),
-S(20,'bedroom',cl('y',1.8,2.1),[y(0,{pose:'sit',moods:[[0,'sad']],gestures:[[0,'handsFace']]})],Q),
-S(21,'bedroom','pull',[y(0,{pose:'sit',moods:[[0,'tired']],gestures:[[0,'idle']]})],Q),
+S(20,'bedroom',cl('y',1.8,2.1),[y(0,{pose:'floor',moods:[[0,'sad']],gestures:[[0,'handsFace']]})],Q),
+S(21,'bedroom','pull',[y(0,{pose:'floor',moods:[[0,'tired']],gestures:[[0,'idle']]})],Q),
 I(22,{type:'timeline',from:'THE CRIME',marks:[[.12,'THE CRIME','#888888'],[.9,'AFTER','#e5262d']],span:[.12,.9],spanLabel:'THE PART MOVIES SKIP'},{cam:'push'}),
 S(23,'cinema','pull',[],{crowd:{x:[-5,5],z:[5,10],n:18,blurFar:6},titles:[[.2,2.2,'MYTH #1',{y:200,color:'#ffd24a'}]]}),
 S(24,'cinema','push',[su(0,{moods:[[0,'evil']],gestures:[[0,'crossed']]})],{crowd:{x:[-5,5],z:[7,11],n:12}}),
@@ -54,7 +55,7 @@ S(40,'alley','pull',[y(0,{moods:[[0,'sad']],gestures:[[0,'idle']]})],{...Q,tags:
 S(41,'alley',{move:'push',zoom:[2.0,2.4],follow:'y',bgBlur:4},[y(0,{moods:[[0,'sad']],reacts:[[1,'slump']]})],Q),
 S(42,'bedroom','push',[y(0,{pose:'lie',moods:[[0,'sleepy'],[1.4,'worry']]})],{...Q,titles:[[.2,2.2,'DAY TWO',{y:190,color:'#ffd24a'}]]}),
 I(43,{type:'tv',title:'A MOVIE',ticker:'FEEL POWERFUL',channel:'CINEMA 1',live:false},{cam:'pull'}),
-S(44,'bedroom',cl('y',1.8,2.1),[y(0,{pose:'sit',moods:[[0,'shock'],[1.6,'sad']],reacts:[[.3,'slump']]})],{...Q,tags:[[.3,2.8,'THE GROUND IS GONE',{actor:'y',dx:140,dy:-210}]]}),
+S(44,'bedroom',cl('y',1.8,2.1),[y(0,{pose:'floor',moods:[[0,'shock'],[1.6,'sad']],reacts:[[.3,'slump']]})],{...Q,tags:[[.3,2.8,'THE GROUND IS GONE',{actor:'y',dx:140,dy:-210}]]}),
 S(45,'kitchen',{move:'push',zoom:[2.2,2.6],focus:[1180,520],bgBlur:4},[y(0,{moods:[[0,'tired']],gestures:[[0,'coffee']]})],{tags:[[.3,2.6,'THE MUG',{xy:[1180,540],dx:100,dy:-110}]]}),
 S(46,'kitchen',{move:'panL',zoom:[1.9,2.1],focus:[740,300],bgBlur:3},[y(0,{moods:[[0,'tired']],gestures:[[0,'idle']]})],{tags:[[.2,1.4,'THE CALENDAR',{xy:[740,300],dx:90,dy:-90}]]}),
 S(47,'kitchen',cl('y',1.9,2.3),[y(0,{moods:[[0,'fear'],[1.2,'sad']]})],{...Q,tags:[[.3,2.2,'LIKE GLASS',{actor:'y',dx:140,dy:-200}]]}),
