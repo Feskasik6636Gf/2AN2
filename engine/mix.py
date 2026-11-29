@@ -49,8 +49,11 @@ if np.abs(voice).max()>0:
     w=int(.05*SR); ve=np.sqrt(np.convolve(voice**2,np.ones(w)/w,'same')); act=np.clip(ve/0.02,0,1)
     sm=np.convolve(act,np.ones(int(.3*SR))/int(.3*SR),'same'); duck=1-.65*sm
 else: duck=np.ones(n)
-bed=music*.14*duck+amb*.1*(1-.35*(1-duck))
-L=voice+bed+fxL*.6; R=voice+bed+fxR*.6
+# ambience nearly vanishes in voice pauses (moderate silence); fx and ambience are kept low under the voice
+if np.abs(voice).max()>0:
+    k=int(1.2*SR); c=np.concatenate([[0],np.cumsum(act)]); i=np.arange(len(act)); sm2=np.clip((c[np.minimum(i+k//2,len(act))]-c[np.maximum(i-k//2,0)])/k*3,0,1); amb=amb*(.15+.85*sm2)
+bed=music*.14*duck+amb*.05*(1-.35*(1-duck))
+L=voice+bed+fxL*.3; R=voice+bed+fxR*.3
 y=np.stack([L,R],1)
 rms=np.sqrt((y**2).mean())+1e-9; y=y*min(3,.1/rms)          # loudness to the reference (~ -20 dB RMS)
 y=np.tanh(y*1.2)/np.tanh(1.2)                              # soft limiter
