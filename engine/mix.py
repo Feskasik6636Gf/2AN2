@@ -26,8 +26,13 @@ for e in E['events']:
     if os.path.exists(os.path.join(sfxdir,name+'.wav')):
         a=(pan+1)*np.pi/4  # equal-power pan
         put(fxL,sfx(name),t,vol*np.cos(a)*1.414); put(fxR,sfx(name),t,vol*np.sin(a)*1.414)
-prev=None
+# one continuous bed per location: merge neighbouring shots with the same ambience (no fade dip at every cut)
+am=[]
 for t0,t1,name in E['amb']:
+    if am and am[-1][2]==name and abs(am[-1][1]-t0)<.05: am[-1][1]=t1
+    else: am.append([t0,t1,name])
+prev=None
+for t0,t1,name in am:
     if not name: prev=None; continue
     lead=.35 if (prev is not None and prev!=name and t0>.35) else 0.0   # J-cut
     s0=t0-lead; b=sfx(name); seg=np.zeros(int((t1-s0)*SR)+1)
@@ -44,7 +49,7 @@ if np.abs(voice).max()>0:
     w=int(.05*SR); ve=np.sqrt(np.convolve(voice**2,np.ones(w)/w,'same')); act=np.clip(ve/0.02,0,1)
     sm=np.convolve(act,np.ones(int(.3*SR))/int(.3*SR),'same'); duck=1-.65*sm
 else: duck=np.ones(n)
-bed=music*.14*duck+amb*.3*(1-.35*(1-duck))
+bed=music*.14*duck+amb*.1*(1-.35*(1-duck))
 L=voice+bed+fxL*.6; R=voice+bed+fxR*.6
 y=np.stack([L,R],1)
 rms=np.sqrt((y**2).mean())+1e-9; y=y*min(3,.1/rms)          # loudness to the reference (~ -20 dB RMS)
