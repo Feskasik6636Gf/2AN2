@@ -1,0 +1,22 @@
+// Персонажи «What if all women vanished». После исчезновения взрослых женщин нет (кроме Даны в воспоминаниях и выросшей Даны).
+module.exports={
+ Y:{age:36,fig:'slim',shape:'oval',hair:'messy',hairCol:'#5a3a22',outfit:'hoodie2',top:'#e0a030',pants:'#3a4a6a',shoe:'#2a2a30',acc:'stubble'},
+ OLDY:{age:75,fig:'slim',shape:'oval',hair:'balding',hairCol:'#c8c8c8',outfit:'hoodie2',top:'#e0a030',pants:'#3a4a6a',shoe:'#2a2a30',acc:'glasses+beard',cane:true},
+ DANA:{age:34,fig:'girl',shape:'egg',hair:'pony',hairCol:'#7a4a22',outfit:'sweater',top:'#d65a7a',pants:'#3a3a4a',shoe:'#eee'},
+ D18:{age:18,fig:'girl',shape:'egg',hair:'long',hairCol:'#7a4a22',outfit:'hoodie',top:'#4a8a6a',pants:'#2a2a3a',shoe:'#eee',acc:'headphones',bag:'#c04a4a'},
+ WALT:{age:79,fig:'slim',shape:'oval',hair:'balding',hairCol:'#bbb',outfit:'cardigan',top:'#8a7a5a',pants:'#4a4a3a',shoe:'#3a2a1a',acc:'glasses+mustache'},
+ BERN:{age:77,fig:'girl',shape:'round',hair:'bun2',hairCol:'#ccc',outfit:'cardigan',top:'#c88aa0',pants:'#4a3a3a',shoe:'#3a2a2a',acc:'glasses'},
+ GAB:{age:52,fig:'chubby',shape:'wide',hair:'balding',hairCol:'#444',outfit:'labcoat',top:'#f4f4f4',pants:'#333',shoe:'#222',acc:'beard+glasses'},
+ SURG:{age:46,fig:'muscle',shape:'square',hair:'beanie',hairCol:'#333',outfit:'scrubs',top:'#3a8a7a',pants:'#3a8a7a',shoe:'#eee',acc:'mask'},
+ PILOT:{age:48,fig:'slim',shape:'chin',hair:'cap',hairCol:'#222',outfit:'suit',top:'#1c2a4a',pants:'#1c2a4a',shoe:'#111',acc:'sunglasses+mustache'},
+ COP:{age:50,fig:'chubby',shape:'square',hair:'cap',hairCol:'#555',outfit:'raincoat',top:'#f0c020',pants:'#2a2a34',shoe:'#222',acc:'mustache'},
+ DOC:{age:44,fig:'slim',shape:'oval',hair:'messy',hairCol:'#333',outfit:'labcoat',top:'#f2f2f2',pants:'#333',shoe:'#222',acc:'glasses'},
+ CLERK:{age:55,fig:'chubby',shape:'round',hair:'balding',hairCol:'#666',outfit:'shirt',top:'#6a8aaa',pants:'#2a2a34',shoe:'#222',acc:'mustache'},
+ MAN:{age:40,fig:'slim',shape:'chin',hair:'swoop',hairCol:'#3a2a1a',outfit:'tee',top:'#6a8a6a',pants:'#3a3a4a',shoe:'#222',acc:'stubble'},
+ MAN2:{age:30,fig:'muscle',shape:'square',hair:'spiky',hairCol:'#222',outfit:'hoodie',top:'#6a5af0',pants:'#2a2a3a',shoe:'#eee'},
+ BOY:{age:8,fig:'boy',hair:'messy',hairCol:'#5a3a22',outfit:'tee',top:'#4a8ad8',pants:'#3a3a4a'},
+ BOY2:{age:9,fig:'boy',hair:'spiky',hairCol:'#222',outfit:'hoodie',top:'#e8434f',pants:'#2a2a3a'},
+ BOY3:{age:7,fig:'boy',hair:'cap',hairCol:'#8e3a22',outfit:'varsity',top:'#5aa86a',pants:'#3a3a4a'},
+ SOLD:{age:38,fig:'muscle',shape:'square',hair:'cap',hairCol:'#444',outfit:'army',top:'#6a7a4a',pants:'#5a6a3a',shoe:'#222',acc:'stubble'},
+ BABY:{age:3,fig:'girl',hair:'pony',hairCol:'#7a4a22',outfit:'dress',top:'#ffb8d0'},
+};

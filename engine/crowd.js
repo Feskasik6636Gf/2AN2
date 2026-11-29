@@ -5,7 +5,7 @@ const sh=(h,k)=>{const n=parseInt(h.slice(1),16);let R=n>>16,g=n>>8&255,b=n&255;
 const TOPS=['#e8434f','#3a6ab0','#ffd24a','#5aa86a','#6a5af0','#f08a3a','#2fb59a','#ff7fb0','#efe6dc','#3a3a48','#8a6ad8','#e8a040'];
 const PANTS=['#2a2a3a','#3a4a6a','#2a2426','#4a3a2a','#5a6a8a','#f0e2c8'];
 const HC=['#3a2418','#1a1214','#6e3c22','#8e3a22','#e8c070','#c04a2a','#5a3a2a'];
-function randomChar(o={}){const girl=r()<.5,top=pick(TOPS),pants=pick(PANTS),hc=pick(HC);
+function randomChar(o={}){const girl=(o.male||global.__CROWD_MALE)?(r(),false):r()<.5,top=pick(TOPS),pants=pick(PANTS),hc=pick(HC);
  const hairs=girl?[c=>HAIR.bun2(c,sh(c,.35),sh(c,-.35)),c=>HAIR.long(c,sh(c,.35)),c=>HAIR.pony(c,sh(c,.35)),c=>HAIR.buns(c,sh(c,.35)),c=>HAIR.braids(c,sh(c,.35))]:[c=>HAIR.messy(c,sh(c,.35),sh(c,-.35)),c=>HAIR.swoop(c,sh(c,.35)),c=>HAIR.spiky(c,sh(c,.35)),c=>HAIR.cap(pick(TOPS),'#22243f'),c=>HAIR.beanie(pick(TOPS),'#fff')];
  const out=pick([OUT.hoodie2,OUT.tee,OUT.hoodie,OUT.puffer,OUT.varsity]);
  const fig=girl?'girl':pick(['boy','boy','slim','chubby']);const yrs=18+Math.floor(r()*r()*62);const age=o.age??ageBody(yrs,fig);

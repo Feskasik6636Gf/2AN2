@@ -1,0 +1,53 @@
+const {S,A,I,cl,co,md,fl}=require('./lib');
+const C=require('./cast');
+const mk=(id,ch)=>(slot,o={})=>A(id,ch,slot,o);
+const h=mk('h',C.Y),oh=mk('h',C.OLDY),gab=mk('g',C.GAB),man=mk('m',C.MAN),man2=mk('n',C.MAN2),doc=mk('o',C.DOC),baby=mk('a',C.BABY),d18=mk('e',C.D18),cop=mk('k',C.COP),gl1=mk('p',{age:11,fig:'girl',hair:'pony',hairCol:'#222',outfit:'hoodie',top:'#e8434f'}),gl2=mk('q',{age:9,fig:'girl',hair:'braids',hairCol:'#6e3c22',outfit:'dress',top:'#ffd24a'}),gl3=mk('r',{age:13,fig:'girl',hair:'buns',hairCol:'#1a1214',outfit:'tee',top:'#3a6ab0'});
+const N=t=>({neon:t,neonColor:'#ffd24a'});
+module.exports=[
+// ===== Год 9: первая девочка =====
+S(184,'scienceLab','pull',[],{titles:[[.1,2.6,'YEAR 9',{y:190,color:'#ffd24a'}]],tags:[[.4,2.6,'AN ARTIFICIAL WOMB, FULL TERM',{xy:[960,560],dx:100,dy:-120}]]}),
+S(185,'scienceLab',{move:'push',zoom:[1.5,1.9],focus:[960,560]},[],{tags:[[.3,2.6,'A SMALL GLASS CHAMBER',{xy:[960,560],dx:100,dy:-120}]],fx:[[.5,'sparkles',{}]]}),
+S(186,'hospitalHall','pull',[h([0,6],{moods:[[0,'wow']]})],{tags:[[.2,1.4,'A CITY YOU\'VE NEVER BEEN TO',{actor:'h',dx:150,dy:-230}]]}),
+S(187,'hospitalHall',cl('g',1.8,2.1),[gab(0,{moods:[[0,'joy']],gestures:[[0,'wave']]})],{tags:[[.2,1.8,'GABRIEL INVITES YOU',{actor:'g',dx:150,dy:-200}]]}),
+S(188,'hospitalHall',cl('h',1.8,2.1),[h(0,{moods:[[0,'shy']]})],{thinks:[[0,-1,'Maybe he just wants somebody there.','h']]}),
+S(189,'hospitalHall','pull',[h([0,5],{moods:[[0,'worry']]})],{crowd:{x:[-4,4],z:[6,9],n:30,blurFar:8},tags:[[.3,3.6,'40 MEN, HOLDING THEIR BREATH',{actor:'h',dx:150,dy:-230}]]}),
+S(190,'scienceLab','push',[],{fx:[[.3,'check',{}]],sfx:[[.4,'ding',.5],[1.2,'ding',.5]],tags:[[.2,1.7,'THE MONITOR BEEPS',{xy:[960,500],dx:100,dy:-100}]]}),
+I(191,{type:'timeline',from:'MONTH 0',marks:[[.95,'MONTH 9','#3a8af0']],span:[.05,.95],spanLabel:'THE HEARTBEAT: FAST, SMALL, STEADY'}),
+S(192,'scienceLab',{move:'push',zoom:[2,2.5],focus:[960,560],bgBlur:3},[],{fx:[[.4,'hearts',{}]],tags:[[.3,2.4,'IT HAS NOT STOPPED ONCE',{xy:[960,560],dx:100,dy:-140}]]}),
+S(193,'scienceLab',md('o',1.2,1.4),[doc(0,{moods:[[0,'wow']],gestures:[[0,'hug']]}),baby(1,{moods:[[0,'cry']]})],{tags:[[1.6,3.1,'A BABY GIRL',{actor:'a',dx:150,dy:-170}]]}),
+S(194,'scienceLab',cl('a',2.0,2.5),[baby(0,{moods:[[0,'angry']]})],{fx:[[.5,'anger',{target:'a'}]],tags:[[.2,2.1,'TINY, PURPLE, FURIOUS',{actor:'a',dx:150,dy:-150}]]}),
+S(195,'scienceLab',cl('a',2.0,2.4),[baby(0,{moods:[[0,'cry']],reacts:[[1.5,'jump']]})],{fx:[[1.5,'wordSlam',{target:'a'}]],sfx:[[1.5,'cry',.5]]}),
+S(196,'hospitalHall','pull',[h([0,5],{moods:[[0,'wow'],[1.2,'cry']]})],{crowd:{x:[-4,4],z:[6,9],n:30,blurFar:8},fx:[[1.3,'tears',{target:'h'}]],tags:[[.3,2,'THE FIRST CRY OF A GIRL IN 9 YEARS',{actor:'h',dx:150,dy:-230}]]}),
+S(197,'hospitalHall','track',[],{crowd:{x:[-5,5],z:[6,12],n:18,blurFar:9},fx:[[.3,'sparkles',{}]],tags:[[.4,3.2,'IT ECHOES DOWN THE WHOLE HALLWAY',{xy:[960,520],dx:100,dy:-100}]]}),
+S(198,'hospitalHall','hold',[],{crowd:{x:[-4,4],z:[6,9],n:30,blurFar:8},sfx:[]}),
+S(199,'hospitalHall','pull',[man([-1.4,5],{moods:[[0,'sad']]}),man2([1.4,5.2],{moods:[[0,'sad']]})],{crowd:{x:[-4,4],z:[7,10],n:22,blurFar:9},tags:[[.3,3.2,'WIVES · MOTHERS · DAUGHTERS · SISTERS',{xy:[960,360],dx:100,dy:-80}]]}),
+S(200,'hospitalHall',cl('m',1.8,2.1),[man(0,{moods:[[0,'sad'],[1.6,'cry']]})],{fx:[[1.7,'tears',{target:'m'}]],tags:[[.2,1.5,'STANDING IN SILENCE',{actor:'m',dx:150,dy:-200}]]}),
+S(201,'hospitalHall','push',[man([-1.4,5],{moods:[[0,'cry']]}),man2([.2,5.1],{moods:[[0,'cry']]}),h([1.6,5.2],{moods:[[0,'cry']]})],{crowd:{x:[-5,5],z:[7,10],n:20,blurFar:9},fx:[[.4,'tears',{target:'n'}]]}),
+S(202,'hospitalHall',cl('g',1.8,2.1),[gab(0,{moods:[[0,'cry'],[1.4,'laugh']],gestures:[[0,'wipe']]})],{says:[[6,-1,'She hates us already.','g']],fx:[[.4,'tears',{target:'g'}]]}),
+S(203,'scienceLab','pull',[baby(0,{moods:[[0,'cry']]}),gab(1,{moods:[[0,'love']],gestures:[[0,'hugOpen']]})],{tags:[[.4,2.2,'THEY NAME HER DANA',{actor:'a',dx:150,dy:-170}]],fx:[[.6,'hearts',{target:'g'}]]}),
+S(204,'scienceLab',cl('h',1.8,2.1),[h(0,{moods:[[0,'love'],[1.2,'cry']]})],{fx:[[.4,'tears',{target:'h'}]],thinks:[[0,-1,'I didn\'t ask them to.','h']]}),
+// ===== Год 27 =====
+S(205,'hospitalHall',cl('h',1.7,2.0),[h(0,{moods:[[0,'joy']],gestures:[[0,'idle']]})],{tags:[[.2,1.2,'IT\'S AFTER A LOT OF PEOPLE',{actor:'h',dx:150,dy:-230}]],titles:[[1.4,2.6,'YEAR 27',{y:190,color:'#ffd24a'}]]}),
+I(206,{type:'counter',from:0,to:412,label:'GIRLS IN THE WORLD',icon:'play'}),
+S(207,'schoolYard','pull',[gl1([-1.4,5],{moods:[[0,'joy']],gestures:[[0,'wave']]}),gl2([.2,5.2],{moods:[[0,'laugh']]}),gl3([1.6,5],{moods:[[0,'joy']]})],{tags:[[.3,1.6,'THE FIRST GENERATION',{actor:'p',dx:150,dy:-230}]]}),
+S(208,'playground','panR',[gl1([-1.6,5],{moods:[[0,'angry']],gestures:[[0,'fists']]}),gl2([0,5.2],{moods:[[0,'evil']]}),gl3([1.6,5],{moods:[[0,'smug']],gestures:[[0,'crossed']]})],{tags:[[.3,3,'LOUD · STUBBORN · IMPOSSIBLE TO IMPRESS',{actor:'q',dx:150,dy:-230}]]}),
+S(209,'playground','push',[gl2([0,5.2],{moods:[[0,'love']],gestures:[[0,'cheer']]})],{crowd:{x:[-5,5],z:[7,10],n:12,blurFar:9},tags:[[.3,2.6,'LOVED BY 10,000 UNCLES',{actor:'q',dx:150,dy:-230}]]}),
+S(210,'hospitalHall',cl('h',1.7,2.0),[oh(0,{moods:[[0,'worry']]})],{fx:[[.5,'check',{target:'h'}],[1.4,'question',{target:'h'}]].slice(0,1),titles:[[.1,1.5,'NOT SAVED. NOT YET.',{y:190,color:'#e5262d'}]]}),
+S(211,'basement','panR',[],{tags:[[.3,2,'A LOT OF EMBRYOS',{xy:[500,540]}],[2.1,3.8,'A LOT OF TANKS TO FILL',{xy:[1100,540]}]],fx:[[.4,'snowfall',{}]]}),
+S(212,'scienceLab','push',[],{fx:[[.3,'hearts',{}]],tags:[[.2,1.8,'BUT IT HAS A HEARTBEAT',{xy:[960,520],dx:100,dy:-100}]]}),
+S(213,'road','track',[oh([-2,5.6],{moods:[[0,'calm']],moves:[{t0:.2,t1:2.6,to:[2,5.8]}]})],{...N('YOU, AN OLD MAN NOW')}),
+S(214,'hospitalHall',md('h',1.2,1.4),[oh(0,{moods:[[0,'smug']],gestures:[[0,'wave']]})],{tags:[[.2,1.4,'EVERY CLINIC',{actor:'h',dx:150,dy:-230}]]}),
+S(215,'kitchen','panR',[oh([.8,4.8],{moods:[[0,'joy']],prop:'coffee'}),d18([-1.2,4.6],{moods:[[0,'joy']],moves:[{t0:.2,t1:2.6,to:[-.4,4.6]}],gestures:[[0,'wave']]})],{tags:[[.4,3.8,'EVERY WEEK, A GIRL NAMED DANA',{actor:'e',dx:150,dy:-230}]]}),
+S(216,'kitchen',cl('e',1.7,2.0),[d18(0,{moods:[[0,'smug']],gestures:[[0,'idle']]})],{tags:[[.3,1.9,'BACKPACK · HEADPHONES',{actor:'e',dx:150,dy:-200}]]}),
+S(217,'kitchen','push',[d18(0,{moods:[[0,'tired']],gestures:[[0,'hips']]}),oh(1,{moods:[[0,'worry']]})],{...N('SHE\'S 18 NOW')}),
+S(218,'kitchen',cl('e',1.9,2.3),[d18(0,{moods:[[0,'tired'],[1,'disgust']],reacts:[[1.4,'slump']]})],{fx:[[1.2,'wordSlam',{target:'e'}]],sfx:[[1.2,'whooshSoft',.4]],thinks:[]}),
+S(219,'kitchen',md('e',1.2,1.4),[d18(0,{moods:[[0,'smug']],gestures:[[0,'point']]}),oh(1,{moods:[[0,'joy']]})],{says:[[0,3,'You\'re doing it wrong.','e']]}),
+S(220,'kitchen',cl('h',1.8,2.1),[oh(0,{moods:[[0,'love'],[1.2,'joy']]})],{fx:[[.8,'hearts',{target:'h'}]]}),
+S(221,'kitchen',cl('h',1.9,2.3),[oh(0,{moods:[[0,'cry'],[1.2,'love']]})],{fx:[[.3,'tears',{target:'h'}]],tags:[[.2,2,'27 YEARS',{actor:'h',dx:150,dy:-200}]]}),
+S(222,'kitchen','push',[oh(0,{moods:[[0,'joy']],gestures:[[0,'talk']]}),d18(1,{moods:[[0,'laugh']]})],{says:[[0,-1,'Show me how.','h']]}),
+S(223,'kitchen','pull',[oh([.8,4.8],{moods:[[0,'joy']]}),d18([-.8,4.6],{moods:[[0,'smug']],gestures:[[0,'point']]})],{titles:[[.1,1.6,'SO, HERE\'S THE QUESTION',{y:190,color:'#ffd24a'}]]}),
+S(224,'rainyNight','pull',[h(0,{moods:[[0,'worry']]})],{fx:[[.3,'rain',{}]],tags:[[.4,3,'A STORM CUTS THE ROADS',{actor:'h',dx:150,dy:-230}]]}),
+S(225,'bridge',cl('h',1.7,2.0),[h(0,{moods:[[0,'fear'],[2.2,'angry']]})],{...N('THE ONLY THING BETWEEN HUMANITY AND THE END')}),
+I(226,{type:'note',lines:['WOULD YOU','DRIVE INTO IT?']}),
+S(227,'bridge','push',[cop([-.6,6],{moods:[[0,'smug']],gestures:[[0,'thumbsUp']]})],{fx:[[1.2,'likes',{target:'k'}]],tags:[[.3,1.8,'MOVE THE BARRICADE?',{actor:'k',dx:150,dy:-230}]]}),
+];
