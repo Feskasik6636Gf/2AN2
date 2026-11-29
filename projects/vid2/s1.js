@@ -25,7 +25,7 @@ S(16,'lhNight',cl('h',1.8,2.1),[h(0,{gestures:[[0,'coffee']],moods:[[0,'smug']]}
 // ---------- 3:07 — луна исчезла ----------
 S(17,'lhDark',{move:'punch',zoom:[1,1.25],follow:'h'},[h(0,{gestures:[[0,'coffee']],moods:[[0,'shock']],reacts:[[.4,'jump']]})],{titles:[[.1,2.6,'3:07 AM',{y:190,color:'#e5262d'}]]}),
 S(18,'lhDark',cl('h',1.7,2.0),[h(0,{gestures:[[0,'coffee']],moods:[[0,'fear']]})],{neon:true}),
-I(19,{type:'counter',from:0,to:4.5,label:'BILLION YEARS OF MOONLIGHT — OFF',dur:2.6},{cam:'punch'}),
+I(19,{type:'counter',from:0,to:4500000000,label:'YEARS OF MOONLIGHT — OFF',dur:2.6},{cam:'punch'}),
 S(20,'lhDark','pull',[h(0,{gestures:[[0,'coffee']],moods:[[0,'shock']]})],{neon:true}),
 S(21,'lhDark',SKY,[h(0,{moods:[[0,'wow']]})],{tags:[[.5,2.8,'EMPTY SKY',{xy:[1260,200],dx:-260,dy:60}]]}),
 S(22,'lhDark',{move:'pull',zoom:[1.7,1.1],focus:[960,300]},[h(0,{moods:[[0,'wow']]})],{fx:[[.5,'sparkles',{target:'h'}]]}),
