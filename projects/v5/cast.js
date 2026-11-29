@@ -1,0 +1,21 @@
+// «What if every animal vanished». Животных в движке нет — показываем отсутствие: мяч, поводок, миска, пустые поля.
+module.exports={
+ Y:{age:32,fig:'slim',shape:'oval',hair:'swoop',hairCol:'#4a2e1a',outfit:'hoodie2',top:'#3a8a5a',pants:'#3a4a6a',shoe:'#f2f0ec',acc:'stubble'},
+ OLDY:{age:90,fig:'slim',shape:'oval',hair:'balding',hairCol:'#d0d0d0',outfit:'hoodie2',top:'#3a8a5a',pants:'#3a4a6a',shoe:'#f2f0ec',acc:'glasses+beard',cane:true},
+ MARG:{age:68,fig:'girl',shape:'round',hair:'bob',hairCol:'#c8c8c8',outfit:'apron',top:'#d8884a',pants:'#5a4a3a',shoe:'#3a2a1a',acc:'glasses'},
+ ANCH:{age:40,fig:'girl',shape:'oval',hair:'bob',hairCol:'#222',outfit:'suit',top:'#a83a4a',pants:'#222',shoe:'#111'},
+ MAN:{age:45,fig:'chubby',shape:'round',hair:'balding',hairCol:'#555',outfit:'tee',top:'#6a8aaa',pants:'#3a3a4a',shoe:'#222',acc:'mustache'},
+ CLERK:{age:24,fig:'boy',shape:'egg',hair:'messy',hairCol:'#222',outfit:'apron',top:'#d14b3a',pants:'#222',shoe:'#222'},
+ SCI:{age:42,fig:'girl',shape:'oval',hair:'bun2',hairCol:'#3a2a1a',outfit:'labcoat',top:'#f4f4f4',pants:'#333',shoe:'#222',acc:'glasses'},
+ FARM:{age:50,fig:'chubby',shape:'wide',hair:'cap',hairCol:'#7a5a2a',outfit:'overall',top:'#c8a85a',pants:'#3a5a8a',shoe:'#3a2a1a',acc:'beard'},
+ FARM2:{age:36,fig:'slim',shape:'oval',hair:'bandana',hairCol:'#222',outfit:'shirt',top:'#e8e0c8',pants:'#4a4a3a',shoe:'#3a2a1a'},
+ EDM:{age:12,fig:'boy',shape:'round',hair:'messy',hairCol:'#2a1a12',outfit:'shirt',top:'#b88a5a',pants:'#5a4a3a',shoe:'#3a2a1a'},
+ JUNE:{age:7,fig:'girl',hair:'buns',hairCol:'#3a2418',outfit:'dress',top:'#ffb84a',shoe:'#e8434f'},
+ GEN:{age:58,fig:'chubby',shape:'square',hair:'cap',hairCol:'#666',outfit:'army',top:'#6a7a4a',pants:'#5a6a3a',shoe:'#222',acc:'mustache'},
+ SOLD:{age:27,fig:'muscle',shape:'square',hair:'cap',hairCol:'#333',outfit:'army',top:'#6a7a4a',pants:'#5a6a3a',shoe:'#222'},
+ GRAN:{age:74,fig:'girl',shape:'round',hair:'bun2',hairCol:'#ddd',outfit:'cardigan',top:'#c88aa0',pants:'#4a3a3a',shoe:'#3a2a2a',acc:'glasses'},
+ KID:{age:8,fig:'girl',hair:'pony',hairCol:'#6a3a22',outfit:'tee',top:'#4a8ad8',pants:'#3a3a4a'},
+ KID2:{age:9,fig:'boy',hair:'spiky',hairCol:'#222',outfit:'hoodie',top:'#e8434f',pants:'#2a2a3a'},
+ WORK:{age:38,fig:'muscle',shape:'square',hair:'hard',outfit:'hivis',pants:'#3a4a6a',acc:'mustache'},
+ GOV:{age:55,fig:'slim',shape:'chin',hair:'balding',hairCol:'#777',outfit:'suit',top:'#22262e',pants:'#22262e',shoe:'#111',acc:'glasses'},
+};
