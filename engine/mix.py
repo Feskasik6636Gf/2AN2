@@ -44,8 +44,9 @@ if np.abs(voice).max()>0:
     w=int(.05*SR); ve=np.sqrt(np.convolve(voice**2,np.ones(w)/w,'same')); act=np.clip(ve/0.02,0,1)
     sm=np.convolve(act,np.ones(int(.3*SR))/int(.3*SR),'same'); duck=1-.65*sm
 else: duck=np.ones(n)
-bed=music*.14*duck+amb*.3*(1-.35*(1-duck))
-L=voice+bed+fxL*.6; R=voice+bed+fxR*.6
+AG=float(os.environ.get('AMB_GAIN','.3'));MG=float(os.environ.get('MUSIC_GAIN','.14'));FG=float(os.environ.get('FX_GAIN','.6'));AD=float(os.environ.get('AMB_DUCK','.35'))
+bed=music*MG*duck+amb*AG*(1-AD*(1-duck))
+L=voice+bed+fxL*FG; R=voice+bed+fxR*FG
 y=np.stack([L,R],1)
 rms=np.sqrt((y**2).mean())+1e-9; y=y*min(3,.1/rms)          # loudness to the reference (~ -20 dB RMS)
 y=np.tanh(y*1.2)/np.tanh(1.2)                              # soft limiter
