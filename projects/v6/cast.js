@@ -1,0 +1,21 @@
+// «You are officially the dumbest person in the world» — комедия, английский текст.
+module.exports={
+ Y:{age:28,fig:'boy',shape:'round',hair:'messy',hairCol:'#6a4a2a',outfit:'tee',top:'#f0a030',pants:'#3a4a6a',shoe:'#f2f0ec',acc:'freckles'},
+ ROSA:{age:60,fig:'girl',shape:'round',hair:'bun2',hairCol:'#c8c8c8',outfit:'cardigan',top:'#c85a6a',pants:'#4a3a3a',shoe:'#3a2a2a',acc:'glasses'},
+ TAN:{age:48,fig:'girl',shape:'oval',hair:'bob',hairCol:'#111',outfit:'suit',top:'#8d9099',pants:'#8d9099',shoe:'#222'},
+ BLUE:{age:42,fig:'slim',shape:'chin',hair:'quiff',hairCol:'#333',outfit:'shirt',top:'#3a6ab0',pants:'#2a2a34',shoe:'#222',acc:'stubble'},
+ SUIT:{age:50,fig:'chubby',shape:'square',hair:'balding',hairCol:'#777',outfit:'suit',top:'#22262e',pants:'#22262e',shoe:'#111',acc:'mustache'},
+ CASH:{age:22,fig:'girl',shape:'egg',hair:'pony',hairCol:'#6a3a22',outfit:'apron',top:'#2f8a5a',pants:'#222',shoe:'#222'},
+ REP:{age:35,fig:'slim',shape:'oval',hair:'swoop',hairCol:'#222',outfit:'suit',top:'#a83a4a',pants:'#222',shoe:'#111'},
+ HOST:{age:45,fig:'chubby',shape:'wide',hair:'quiff',hairCol:'#555',outfit:'suit',top:'#2a3a6a',pants:'#2a3a6a',shoe:'#111',acc:'mustache'},
+ TECH:{age:38,fig:'muscle',shape:'square',hair:'hard',outfit:'labcoat',top:'#f4f4f4',pants:'#f4f4f4',shoe:'#eee',acc:'goatee'},
+ ENG:{age:34,fig:'slim',shape:'oval',hair:'messy',hairCol:'#222',outfit:'shirt',top:'#9aa8b8',pants:'#2a2a34',shoe:'#222',acc:'glasses'},
+ ENG2:{age:51,fig:'chubby',shape:'round',hair:'bald',outfit:'sweater',top:'#7a8a6a',pants:'#3a3a44',shoe:'#222',acc:'beard+glasses'},
+ NURSE:{age:41,fig:'girl',shape:'round',hair:'bun2',hairCol:'#3a2a2a',outfit:'scrubs',top:'#6aa8d8',pants:'#6aa8d8',shoe:'#eee'},
+ LAW:{age:27,fig:'girl',shape:'egg',hair:'long',hairCol:'#5a3a22',outfit:'suit',top:'#5a5a6a',pants:'#5a5a6a',shoe:'#222',acc:'glasses'},
+ FEY:{age:68,fig:'slim',shape:'oval',hair:'balding',hairCol:'#888',outfit:'shirt',top:'#e8e0c8',pants:'#4a4a3a',shoe:'#3a2a1a',acc:'glasses'},
+ KID:{age:7,fig:'girl',hair:'pony',hairCol:'#222',outfit:'dress',top:'#e86aa0'},
+ DAD:{age:38,fig:'slim',shape:'oval',hair:'swoop',hairCol:'#3a2a1a',outfit:'hoodie',top:'#5a7a8a',pants:'#333',shoe:'#222'},
+ MAN:{age:45,fig:'chubby',shape:'round',hair:'balding',hairCol:'#555',outfit:'tee',top:'#6a8aaa',pants:'#3a3a4a',shoe:'#222',acc:'mustache'},
+ PRO:{age:40,fig:'slim',shape:'oval',hair:'swoop',hairCol:'#3a2a1a',outfit:'suit',top:'#3a3a48',pants:'#3a3a48',shoe:'#111',acc:'glasses'},
+};
