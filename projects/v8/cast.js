@@ -1,0 +1,20 @@
+// «Superpowers»: герой в худи, мама, инженер Инес Варга, мальчик с бутербродом, толпа.
+module.exports={
+ Y:{age:24,fig:'slim',shape:'oval',hair:'swoop',hairCol:'#3a2418',outfit:'hoodie2',top:'#3a8a5a',pants:'#3a4a6a',shoe:'#f2f0ec',acc:'stubble'},
+ YH:{age:24,fig:'slim',shape:'oval',hair:'helmet',hairCol:'#3a2418',outfit:'hoodie2',top:'#3a8a5a',pants:'#3a4a6a',shoe:'#f2f0ec',acc:'mask'},
+ MOM:{age:55,fig:'girl',shape:'round',hair:'bun2',hairCol:'#aaa',outfit:'cardigan',top:'#c88a6a',pants:'#4a3a3a',shoe:'#3a2a2a'},
+ ENES:{age:50,fig:'girl',shape:'oval',hair:'pixie',hairCol:'#b8b8b8',outfit:'sweater',top:'#3a6a8a',pants:'#2a2a34',shoe:'#222',acc:'glasses'},
+ BOY:{age:8,fig:'boy',shape:'round',hair:'messy',hairCol:'#5a3a22',outfit:'hoodie',top:'#e8a040',pants:'#3a3a4a',bag:'#e8434f'},
+ MAN:{age:45,fig:'chubby',shape:'round',hair:'balding',hairCol:'#555',outfit:'tee',top:'#6a8aaa',pants:'#3a3a4a',shoe:'#222',acc:'mustache'},
+ WOM:{age:30,fig:'girl',shape:'egg',hair:'pony',hairCol:'#6a3a22',outfit:'dress',top:'#e86aa0',shoe:'#eee'},
+ WOM2:{age:28,fig:'girl',shape:'egg',hair:'braids',hairCol:'#222',outfit:'tee',top:'#2fb59a',pants:'#3a3a4a',shoe:'#eee'},
+ TEEN:{age:16,fig:'boy',shape:'egg',hair:'spiky',hairCol:'#222',outfit:'hoodie',top:'#6a5af0',pants:'#2a2a3a',shoe:'#eee'},
+ OLD:{age:74,fig:'slim',shape:'oval',hair:'balding',hairCol:'#ccc',outfit:'cardigan',top:'#7a8a6a',pants:'#4a4a3a',shoe:'#3a2a1a',acc:'glasses',cane:true},
+ DOG:{age:30,fig:'chubby',shape:'round',hair:'chef',outfit:'overall',top:'#e8a040',pants:'#e8434f',shoe:'#c0392b',acc:'mustache'},
+ REP:{age:35,fig:'slim',shape:'oval',hair:'swoop',hairCol:'#222',outfit:'suit',top:'#a83a4a',pants:'#222',shoe:'#111'},
+ USH:{age:26,fig:'slim',shape:'oval',hair:'cap',hairCol:'#333',outfit:'hivis',pants:'#3a4a6a',shoe:'#222'},
+ SING:{age:32,fig:'slim',shape:'chin',hair:'mohawk',hairCol:'#e8434f',outfit:'jersey',top:'#222',pants:'#222',shoe:'#eee',acc:'sunglasses'},
+ SMOM:{age:34,fig:'girl',shape:'egg',hair:'long',hairCol:'#5a3a22',outfit:'sweater',top:'#8a6ad8',pants:'#333',shoe:'#eee'},
+ DUMMY:{age:30,fig:'muscle',shape:'square',hair:'bald',outfit:'tee',top:'#e8b830',pants:'#e8b830',shoe:'#e8b830'},
+ WORK:{age:38,fig:'muscle',shape:'square',hair:'hard',outfit:'hivis',pants:'#3a4a6a',acc:'mustache'},
+};
