@@ -1,0 +1,68 @@
+const {S,A,I,cl,co,md,fl}=require('./lib');
+const C=require('./cast');
+const mk=(id,ch)=>(slot,o={})=>A(id,ch,slot,o);
+const h33=mk('h',C.H33),h45=mk('h',C.H45),h62=mk('h',C.H62),d45=mk('d',C.D45),h9=mk('k',C.H9);
+const card=mk('c',C.CARD),guide=mk('u',C.GUIDE),lil=mk('l',C.LILGIRL),kidg=mk('g',C.KIDG),kidb=mk('b',C.KIDB),engr=mk('e',C.ENGR),engr2=mk('f',C.ENGR2),dummy=mk('y',C.DUMMY),nurse=mk('n',C.NURSE),man=mk('x',C.MAN);
+const N=t=>({neon:t,neonColor:'#ffd24a'});
+const KIDS=[kidg([-2.4,5],{moods:[[0,'wow']]}),kidb([-.6,5.2],{moods:[[0,'joy']]}),mk('k2',{age:6,fig:'girl',hair:'buns',hairCol:'#3a2418',outfit:'dress',top:'#4a8ad8'})([1.2,5],{moods:[[0,'joy']]}),mk('k3',{age:6,fig:'boy',hair:'cap',hairCol:'#8e3a22',outfit:'tee',top:'#5aa86a'})([2.8,5.2],{moods:[[0,'wow']]})];
+module.exports=[
+// ===== 33: сердце =====
+S(188,'streetDay','pull',[h33(0,{moods:[[0,'worry']]})],{tags:[[.2,2.2,'THAT SAME YEAR: SOMETHING ELSE',{actor:'h',dx:150,dy:-230}]]}),
+S(189,'streetDay','track',[h33([-2,6],{moods:[[0,'tired']],moves:[{t0:.2,t1:2.6,to:[2,6.2]}]})],{tags:[[.2,2.8,'WALKING HOME · YOUR CHEST STARTS TO HURT',{actor:'h',dx:150,dy:-230}]]}),
+S(190,'streetDay',cl('h',1.9,2.3),[h33(0,{moods:[[0,'fear'],[.6,'cry']],gestures:[[0,'hips']]})],{fx:[[.4,'steam',{target:'h'}]],tags:[[.2,1.6,'A HEAVY, BURNING PRESSURE',{actor:'h',dx:150,dy:-200}]]}),
+S(191,'hospitalHall','push',[h33([-1,5],{moods:[[0,'fear']]}),nurse([1,5.2],{moods:[[0,'calm']]})],{tags:[[.2,1.7,'THE EMERGENCY ROOM',{actor:'h',dx:150,dy:-230}]]}),
+S(192,'hospitalRoom','pull',[h33([-1,4.6],{moods:[[0,'worry']]}),mk('c',C.DOC)([1,4.8],{moods:[[0,'calm']],gestures:[[0,'talk']]})],{tags:[[.2,2.4,'"IT\'S STRESS." "A PANIC ATTACK."',{actor:'c',dx:150,dy:-230}]]}),
+S(193,'hospitalRoom',cl('h',1.9,2.2),[h33(0,{moods:[[0,'angry'],[2.4,'sad']],gestures:[[0,'talk']]})],{says:[[0,3,'It\'s not.','h']],tags:[[2.2,4.5,'A PAMPHLET. IT\'S YOUR HEART.',{actor:'h',dx:150,dy:-200}]]}),
+I(194,{type:'note',lines:['WOMEN: DIFFERENT SYMPTOMS','DURING A HEART ATTACK']}),
+S(195,'hospitalHall','push',[mk('c',C.DOC)([-1,5],{moods:[[0,'calm']],gestures:[[0,'shrug']]}),h33([1,5.2],{moods:[[0,'sad']]})],{tags:[[.2,2.5,'MORE LIKELY TO BE TOLD IT\'S SOMETHING ELSE',{actor:'h',dx:150,dy:-230}]]}),
+S(196,'hospitalRoom','pull',[],{tags:[[.2,.9,'NAUSEA',{xy:[520,420]}],[1,1.8,'BACK PAIN',{xy:[900,420]}],[1.9,2.6,'TIREDNESS',{xy:[1300,420]}]]}),
+I(197,{type:'timeline',from:'VISIT 1',marks:[[.3,'VISIT 2','#ffd24a'],[.65,'VISIT 3','#ffd24a'],[.95,'TAKEN SERIOUSLY','#3a8af0']],span:[.05,.95],spanLabel:'THREE VISITS · TWO WEEKS'}),
+S(198,'hospitalRoom','push',[card([1,4.6],{pose:'sit',moods:[[0,'calm']],gestures:[[0,'idle']]}),h33([-1,4.8],{pose:'sit',moods:[[0,'worry']]})],{tags:[[.2,2.7,'A CARDIOLOGIST FINALLY SITS ACROSS FROM YOU',{actor:'c',dx:150,dy:-230}]]}),
+S(199,'hospitalRoom',cl('c',1.9,2.2),[card(0,{moods:[[0,'sad']],gestures:[[0,'talk']]})],{says:[[6,-1,'You should have been here earlier.','c']]}),
+S(200,'hospitalRoom',cl('h',1.9,2.3),[h33(0,{moods:[[0,'sad']],gestures:[[0,'talk']]})],{says:[[0,-1,'I know. I was.','h']]}),
+S(201,'hospitalRoom','pull',[h33(0,{pose:'sit',moods:[[0,'tired'],[1,'joy']]})],{tags:[[.2,1.4,'YOU\'RE FINE. YOU RECOVER.',{actor:'h',dx:150,dy:-230}]]}),
+S(202,'hospitalRoom',cl('h',1.9,2.3),[h33(0,{moods:[[0,'wow']],gestures:[[0,'think']]})],{fx:[[.5,'bulb',{target:'h'}]],tags:[[.2,1.5,'BUT IT CHANGES SOMETHING IN YOU',{actor:'h',dx:150,dy:-200}]]}),
+S(203,'cityNight','push',[h33(0,{moods:[[0,'angry']]})],{tags:[[.2,2.4,'IT ISN\'T JUST ABOUT CARS. IT\'S EVERYTHING.',{actor:'h',dx:150,dy:-230}]]}),
+S(204,'cityNight','panR',[],{tags:[[.2,.8,'MEDICINE',{xy:[420,420]}],[.9,1.7,'OFFICES',{xy:[760,420]}],[1.8,2.4,'BUILDINGS',{xy:[1100,420]}],[2.5,3,'TOOLS',{xy:[1440,420]}]]}),
+S(205,'streetDay','pull',[],{crowd:{x:[-6,6],z:[6,13],n:34,blurFar:10},tags:[[.2,2.8,'THE WORLD WAS BUILT AROUND AN "AVERAGE" PERSON',{xy:[960,400],dx:100,dy:-80}]]}),
+S(206,'streetDay','push',[man(0,{moods:[[0,'calm']],gestures:[[0,'idle']]})],{tags:[[.2,1.6,'FOR A VERY LONG TIME…',{actor:'x',dx:150,dy:-230}]]}),
+S(207,'streetDay',cl('x',1.7,2.0),[man(0,{moods:[[0,'smug']],gestures:[[0,'hips']]})],{tags:[[.2,1.6,'…THAT PERSON WAS A MAN',{actor:'x',dx:150,dy:-200}]]}),
+// ===== 45: компания =====
+S(208,'ceoOffice','pull',[h45(0,{moods:[[0,'joy']],gestures:[[0,'idle']]})],{titles:[[.1,2.4,'AGE 45',{y:190,color:'#ffd24a'}]],tags:[[.4,2.8,'SO YOU KEEP GOING',{actor:'h',dx:150,dy:-230}]]}),
+S(209,'ceoOffice','push',[h45(0,{moods:[[0,'smug']],gestures:[[0,'hips']]})],{fx:[[.6,'sparkles',{target:'h'}]],tags:[[.2,2.2,'YOUR COMPANY IS BIG. REAL BIG.',{actor:'h',dx:150,dy:-230}]]}),
+I(210,{type:'counter',from:0,to:300,label:'PEOPLE · TWO FACTORIES'}),
+I(211,{type:'counter',from:0,to:110,label:'CAR MODELS WITH YOUR SEAT BELTS'}),
+S(212,'garage','pull',[d45(0,{moods:[[0,'joy']],gestures:[[0,'wave']]})],{tags:[[.2,2.2,'DANNY RUNS THE SHOP FLOOR',{actor:'d',dx:150,dy:-230}]]}),
+S(213,'garage',cl('d',1.8,2.1),[d45(0,{moods:[[0,'laugh']],gestures:[[0,'talk']]})],{tags:[[.2,3.5,'GRAY HAIR · A SOFT SPOT FOR TERRIBLE JOKES',{actor:'d',dx:150,dy:-200}]]}),
+S(214,'garage','push',[d45(0,{moods:[[0,'joy']],gestures:[[0,'point']]})],{tags:[[.2,2.7,'HIS SHIRT: "MY SISTER\'S COMPANY"',{actor:'d',dx:150,dy:-120}]]}),
+S(215,'garage','pull',[d45(0,{moods:[[0,'laugh']],reacts:[[.4,'jump']],gestures:[[0,'cheer']]})],{fx:[[.6,'sparkles',{target:'d'}]],tags:[[.2,2.6,'VERY PROUD. VERY LOUD.',{actor:'d',dx:150,dy:-230}]]}),
+// ===== 62: школьная экскурсия =====
+S(216,'garage','push',[h62(0,{moods:[[0,'love']],gestures:[[0,'idle']]})],{titles:[[.1,2.2,'AGE 62',{y:190,color:'#ffd24a'}]],tags:[[.4,2,'RETIRED, MOSTLY',{actor:'h',dx:150,dy:-230}]]}),
+S(217,'garage','track',[h62([-2,5],{moods:[[0,'joy']],moves:[{t0:.2,t1:1.6,to:[2,5.2]}]})],{tags:[[.2,1.7,'BUT SOME FRIDAYS…',{actor:'h',dx:150,dy:-230}]]}),
+S(218,'garage','pull',[h62([-3,5],{moods:[[0,'joy']]})],{crowd:{x:[0,4],z:[6,8],n:6,blurFar:9},tags:[[.2,3,'YOU VISIT THE FACTORY · A SCHOOL GROUP COMES THROUGH',{actor:'h',dx:150,dy:-230}]]}),
+S(219,'garage','push',[],{tags:[[.2,2.8,'30 KIDS · ALL ABOUT SIX',{xy:[960,360],dx:100,dy:-60}]]}),
+S(220,'garage','panR',[guide([-2,5],{moods:[[0,'joy']],gestures:[[0,'point']]}),dummy([.4,5.2],{moods:[[0,'calm']]})],{tags:[[.2,1.5,'THE DUMMIES',{xy:[700,340]}],[1.6,2.5,'THE BELTS',{xy:[1100,340]}],[2.6,4,'THE TESTING TRACK',{xy:[1400,340]}]]}),
+S(221,'principalOffice','push',[guide(0,{moods:[[0,'joy']],gestures:[[0,'point']]})],{tags:[[.2,3.1,'BY THE BIG WINDOW HE ASKS…',{actor:'u',dx:150,dy:-230}]]}),
+S(222,'principalOffice',cl('u',1.8,2.1),[guide(0,{moods:[[0,'smug']],gestures:[[0,'talk']]})],{says:[[0,-1,'Who\'s the smartest person who works here?','u']]}),
+S(223,'schoolYard','pull',[...KIDS],{tags:[[.2,1.4,'THE KIDS LOOK AROUND',{actor:'g',dx:150,dy:-230}],[1.5,3.4,'SOME POINT AT THE ENGINEERS',{actor:'b',dx:150,dy:-230}]]}),
+S(224,'schoolYard',cl('b',1.7,2.0),[kidb(0,{moods:[[0,'smug']],gestures:[[0,'point']]})],{tags:[[.2,1.4,'SOME POINT AT THE GUIDE',{actor:'b',dx:150,dy:-200}]]}),
+S(225,'principalOffice','push',[lil([-1.4,4.6],{moods:[[0,'wow']],gestures:[[0,'idle']]})],{tags:[[.2,4.3,'A LITTLE GIRL IN A PURPLE JACKET · A MISSING FRONT TOOTH',{actor:'l',dx:150,dy:-230}]]}),
+S(226,'principalOffice','pull',[lil([-1.4,4.6],{moods:[[0,'wow']]}),h62([2,6],{moods:[[0,'calm']]})],{tags:[[.2,4.1,'SHE SEES AN OLD WOMAN WITH WHITE HAIR IN THE CORNER',{actor:'h',dx:150,dy:-230}]]}),
+S(227,'principalOffice',cl('l',1.8,2.1),[lil(0,{moods:[[0,'joy'],[1.6,'wow']],gestures:[[0,'point']]})],{tags:[[.2,1.6,'SHE POINTS AT YOU',{actor:'l',dx:150,dy:-200}]]}),
+S(228,'principalOffice','push',[guide([-1.4,4.6],{moods:[[0,'laugh']],gestures:[[0,'talk']]}),lil([1.2,4.8],{moods:[[0,'smug']],gestures:[[0,'talk']]})],{says:[[3,-1,'Because she looks like she knows how it works.','l']]}),
+S(229,'principalOffice',cl('h',1.8,2.1),[h62(0,{moods:[[0,'joy']],gestures:[[0,'idle']]})],{tags:[[.2,1.7,'THE KIND OF THING A SIX-YEAR-OLD SAYS',{actor:'h',dx:150,dy:-200}]]}),
+S(230,'principalOffice',cl('h',1.9,2.3),[h62(0,{moods:[[0,'love']],gestures:[[0,'idle']]})],{fx:[[.8,'hearts',{target:'h'}]],tags:[[.2,2.9,'BUT YOU HOLD ONTO IT FOR A VERY LONG TIME',{actor:'h',dx:150,dy:-200}]]}),
+S(231,'classroom','push',[mk('k',C.H6)(0,{moods:[[0,'wow']],gestures:[[0,'point']]})],{tags:[[.2,3.1,'THE BOY YOU POINTED AT IN FIRST GRADE',{actor:'k',dx:150,dy:-230}]]}),
+S(232,'livingRoom','pull',[],{tags:[[.2,1.5,'A RED NOTEBOOK',{xy:[900,640]}],[1.6,3.4,'A PINK BLANKET',{xy:[1250,640]}]],fx:[[.4,'sparkles',{}]]}),
+S(233,'garage','track',[h62([-2,5],{moods:[[0,'joy']],moves:[{t0:.2,t1:1.6,to:[2,5.2]}]}),lil([-3.6,5.4],{moods:[[0,'joy']],moves:[{t0:.8,t1:2.4,to:[.4,5.4]}],run:true})],{tags:[[.2,2.6,'ON YOUR WAY OUT, THE GIRL RUNS AFTER YOU',{actor:'l',dx:150,dy:-230}]]}),
+S(234,'garage',cl('l',1.8,2.1),[lil(0,{moods:[[0,'joy']],gestures:[[0,'book']],prop:'book'})],{tags:[[.2,3,'A LITTLE DRAWING · IN CRAYON',{actor:'l',dx:150,dy:-200}]]}),
+I(235,{type:'note',lines:['A BICYCLE HELMET','WITH A VERY','STRANGE SHAPE']}),
+S(236,'garage','push',[lil([-.8,5],{moods:[[0,'smug']],gestures:[[0,'talk']]}),h62([.9,5.2],{moods:[[0,'wow']],gestures:[[0,'book']],prop:'book'})],{says:[[0,2,'I made it fit.','l']]}),
+S(237,'garage',cl('h',1.9,2.3),[h62(0,{moods:[[0,'love'],[1.2,'joy']]})],{fx:[[1,'hearts',{target:'h'}]],tags:[[.2,1.7,'YOU SMILE. YOU DON\'T SAY "CUTE."',{actor:'h',dx:150,dy:-200}]]}),
+S(238,'garage',cl('h',2.0,2.4),[h62(0,{moods:[[0,'joy'],[.8,'love']],gestures:[[0,'talk']]})],{says:[[0,-1,'Show me how it works.','h']],fx:[[1,'sparkles',{target:'h'}]]}),
+S(239,'cityNight','pull',[h45(0,{moods:[[0,'wow']]})],{...N('THE QUESTION')}),
+I(240,{type:'note',lines:['IF YOU WERE BORN A GIRL','KNOWING EVERYTHING','YOU KNOW NOW…']}),
+I(241,{type:'note',lines:['WHAT\'S THE FIRST','THING YOU\'D CHANGE?']}),
+S(242,'meetingRoom','push',[h33([-.6,3.6],{moods:[[0,'angry']],gestures:[[0,'idle']]})],{tags:[[.2,3.6,'ROOM NUMBER 41…',{actor:'h',dx:150,dy:-230}]]}),
+S(243,'garage','push',[h62([-.6,5],{moods:[[0,'wink']],gestures:[[0,'thumbsUp']]}),lil([.9,5.2],{moods:[[0,'joy']],gestures:[[0,'cheer']]})],{fx:[[.8,'confetti',{}]]}),
+];
