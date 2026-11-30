@@ -80,7 +80,7 @@ function cta(d,o={}){const name=esc(o.name??'IYA2D'),dur=o.dur??5;if(d<0||d>dur)
  <circle cx="${x+50}" cy="${y+46}" r="32" fill="#ffd24a" stroke="${OL}" stroke-width="3"/><circle cx="${x+40}" cy="${y+40}" r="6" fill="${OL}"/><circle cx="${x+60}" cy="${y+40}" r="6" fill="${OL}"/><path d="M${x+38},${y+58} q12,10 24,0" stroke="${OL}" stroke-width="4" fill="none"/>
  <text x="${x+96}" y="${y+44}" font-family="${FONT}" font-weight="bold" font-size="28" fill="#fff">${name}</text><text x="${x+96}" y="${y+72}" font-family="${FONT}" font-size="18" fill="#9a98a6">@${name.toLowerCase()}</text>
  <path d="M${x+300},${y+56} v-16 h8 l8,-14 q6,0 5,8 l-2,8 h14 q6,0 5,7 l-4,14 q-1,5 -7,5 h-27z" fill="#fff"/>
- <rect x="${x+345}" y="${y+25}" width="${clicked?150:140}" height="42" rx="21" fill="${clicked?'#3a3842':'#e5262d'}" transform="scale(${press}) " /><text x="${x+(clicked?420:415)}" y="${y+53}" text-anchor="middle" font-family="${FONT}" font-weight="bold" font-size="18" fill="#fff">${clicked?'ПОДПИСАН ✓':'ПОДПИСАТЬСЯ'}</text>
+ <rect x="${x+345}" y="${y+25}" width="${clicked?150:140}" height="42" rx="21" fill="${clicked?'#3a3842':'#e5262d'}" transform="scale(${press}) " /><text x="${x+(clicked?420:415)}" y="${y+53}" text-anchor="middle" font-family="${FONT}" font-weight="bold" font-size="18" fill="#fff">${clicked?'SUBSCRIBED ✓':'SUBSCRIBE'}</text>
  <path d="M${x+500},${y+36} q0,-12 -8,-12 q-8,0 -8,12 v10 l-4,6 h24 l-4,-6z" fill="${d>2.6?'#ffd24a':'#fff'}"/>
  ${d<2.6?`<path transform="translate(${f(cx)},${f(cy)}) scale(${press})" d="M0,0 L0,34 L9,26 L16,40 L22,37 L15,23 L27,23Z" fill="#fff" stroke="#000" stroke-width="2.5"/>`:''}</g>`;}
 
