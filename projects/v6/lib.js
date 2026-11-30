@@ -16,7 +16,7 @@ function wIdx(id,pat,last){
  throw new Error('нет слова '+pat+' в фразе '+id+': '+P[id].text);
 }
 const spotsCache={};
-const spots=set=>{if(typeof set!=='string')return [[-.6,5],[.7,5.2]];return spotsCache[set]||(spotsCache[set]=D.LOC[set]().spots);};
+const spots=set=>{if(set==='suburbs'||set==='nightSuburb')return [[-.8,6],[.8,6.2]];if(typeof set!=='string')return [[-.6,5],[.7,5.2]];return spotsCache[set]||(spotsCache[set]=D.LOC[set]().spots);};
 // актёр: slot 0/1 (позиции локации) или [x,z]
 function A(id,char,slot,o={}){return Array.isArray(slot)?{id,char,at:[slot[0],slot[1]],...o}:{id,char,slot,...o};}
 const cams={push:{move:'push'},pull:{move:'pull'},panL:{move:'panL'},panR:{move:'panR'},punch:{move:'punch'},hold:{move:'hold'},track:{move:'track'}};
