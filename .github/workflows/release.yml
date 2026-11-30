@@ -1,0 +1,32 @@
+name: IYA2D release (full quality, draft)
+# Скачивает готовые final-<project> из прошлых рендеров и кладёт mp4 (без сжатия) в черновик релиза — виден только владельцам репозитория.
+on:
+  push:
+    paths: ['release/list.txt']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: download finals
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          mkdir -p out
+          while read -r P RUN NAME; do
+            [ -n "$P" ] || continue
+            echo "== $P ($RUN) -> $NAME"
+            rm -rf dl && gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n "final-$P" -D dl
+            mv "dl/$P.mp4" "out/$NAME" && ls -la "out/$NAME"
+          done < release/list.txt
+      - name: create draft release
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          TAG=videos-$(date +%Y%m%d-%H%M)
+          gh release create "$TAG" out/*.mp4 -R "$GITHUB_REPOSITORY" --draft --target "$GITHUB_SHA" --title "Videos (full quality) $TAG" --notes "Six finished videos, 1080p, uncompressed. Draft: visible only to repository owners."
+          echo "created draft $TAG"
