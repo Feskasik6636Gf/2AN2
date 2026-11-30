@@ -1,0 +1,46 @@
+name: IYA2D compress
+# Берёт готовый final-<project> из прошлого рендера, сжимает до лёгкого 720p mp4 (<95 МБ) и кладёт в renders/<project>_small.mp4
+on:
+  push:
+    paths: ['compress/list.txt']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: compress-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: |
+          M=$(awk 'NF==2 && $1 ~ /^[A-Za-z0-9_-]+$/ && $2 ~ /^[0-9]+$/ {printf "%s{\"p\":\"%s\",\"run\":\"%s\"}", (n++?",":""), $1, $2}' compress/list.txt)
+          echo "matrix={\"include\":[$M]}" >> $GITHUB_OUTPUT
+  compress:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: download final artifact
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: gh run download ${{ matrix.run }} -R ${{ github.repository }} -n final-${{ matrix.p }} -D dl && ls -la dl
+      - name: encode 720p
+        run: |
+          mkdir -p renders
+          ffmpeg -v error -y -i dl/${{ matrix.p }}.mp4 -vf scale=1280:720 -c:v libx264 -preset medium -b:v 700k -maxrate 900k -bufsize 1800k -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart renders/${{ matrix.p }}_small.mp4
+          ls -la renders/${{ matrix.p }}_small.mp4
+          ffprobe -v error -show_entries stream=codec_type,width,height:format=duration,size -of compact renders/${{ matrix.p }}_small.mp4
+      - name: commit
+        run: |
+          P=${{ matrix.p }}; S=$(stat -c %s renders/${P}_small.mp4)
+          [ $S -lt 95000000 ] || { echo "too big: $S"; exit 1; }
+          git config user.name "iya2d-render"; git config user.email "actions@users.noreply.github.com"
+          git add renders/${P}_small.mp4 && git commit -m "compress: $P" && for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((RANDOM%10+3)); done
